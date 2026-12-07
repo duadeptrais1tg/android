@@ -14,6 +14,7 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
 
+import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.nhom.foodtrip.auth.ProfileFragment;
 import com.nhom.foodtrip.receiver.NetworkChangeReceiver;
@@ -44,6 +45,10 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+
+        // Toolbar chung làm ActionBar -> có chỗ hiện Options Menu (⋮)
+        MaterialToolbar toolbar = findViewById(R.id.main_toolbar);
+        setSupportActionBar(toolbar);
 
         bottomNav = findViewById(R.id.bottom_nav);
         tvOfflineBanner = findViewById(R.id.tv_offline_banner);
