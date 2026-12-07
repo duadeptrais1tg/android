@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chuỗi phần B (Quán ăn & điểm đến). Prefix: rest_ -->
+<resources>
+    <string name="rest_placeholder">Phần B</string>
+</resources>

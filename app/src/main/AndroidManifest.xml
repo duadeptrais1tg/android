@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    MANIFEST CHUNG CỦA NHÓM – đã khai báo sẵn MỌI Activity/Service/Receiver.
+    Không thành viên nào tự thêm/sửa file này; cần thay đổi thì báo cả nhóm.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Kiểm tra trạng thái mạng (NetworkChangeReceiver – phần A) -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Thông báo nhắc lịch trình (Android 13+ phải xin quyền lúc chạy) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Foreground service theo dõi chuyến đi (phần C) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+    <application
+        android:name=".FoodTripApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FoodTrip"
+        tools:targetApi="31">
+
+        <!-- ===== Chung ===== -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- ===== Phần A: Tài khoản ===== -->
+        <activity
+            android:name=".auth.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.EditProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.ChangePasswordActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.FavoritesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.SettingsActivity"
+            android:exported="false" />
+
+        <!-- NetworkChangeReceiver được đăng ký ĐỘNG trong MainActivity
+             (từ Android 7, CONNECTIVITY_ACTION không còn gửi tới receiver khai báo tĩnh) -->
+        <receiver
+            android:name=".receiver.NetworkChangeReceiver"
+            android:exported="false" />
+
+        <!-- ===== Phần B: Quán ăn & điểm đến ===== -->
+        <activity
+            android:name=".restaurant.RestaurantDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".restaurant.AddEditRestaurantActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".restaurant.DestinationDetailActivity"
+            android:exported="false" />
+
+        <!-- ===== Phần C: Đánh giá & lịch trình ===== -->
+        <activity
+            android:name=".review.WriteReviewActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".review.MyReviewsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".tour.TourDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".tour.AddTourStopActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <receiver
+            android:name=".tour.TourReminderReceiver"
+            android:exported="false" />
+
+        <service
+            android:name=".tour.TourForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Theo dõi lịch trình du lịch ẩm thực đang diễn ra" />
+        </service>
+    </application>
+
+</manifest>

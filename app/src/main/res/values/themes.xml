@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme chung Material 3 (DayNight, không ActionBar – mỗi màn hình tự đặt MaterialToolbar). -->
+<resources>
+    <style name="Base.Theme.FoodTrip" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ft_primary</item>
+        <item name="colorOnPrimary">@color/ft_on_primary</item>
+        <item name="colorPrimaryContainer">@color/ft_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ft_on_primary_container</item>
+        <item name="colorSecondary">@color/ft_secondary</item>
+        <item name="colorOnSecondary">@color/ft_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/ft_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/ft_on_secondary_container</item>
+        <item name="colorTertiary">@color/ft_tertiary</item>
+        <item name="android:colorBackground">@color/ft_background</item>
+        <item name="colorSurface">@color/ft_surface</item>
+        <item name="colorOnSurface">@color/ft_on_surface</item>
+    </style>
+
+    <style name="Theme.FoodTrip" parent="Base.Theme.FoodTrip" />
+</resources>

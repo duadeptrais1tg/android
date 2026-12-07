@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bảng màu chung (tông cam ẩm thực). Không sửa riêng lẻ – báo nhóm. -->
+<resources>
+    <color name="ft_primary">#E8580C</color>
+    <color name="ft_on_primary">#FFFFFF</color>
+    <color name="ft_primary_container">#FFDBCB</color>
+    <color name="ft_on_primary_container">#360F00</color>
+    <color name="ft_secondary">#77574A</color>
+    <color name="ft_on_secondary">#FFFFFF</color>
+    <color name="ft_secondary_container">#FFDBCE</color>
+    <color name="ft_on_secondary_container">#2C160C</color>
+    <color name="ft_tertiary">#6A5F2F</color>
+    <color name="ft_background">#FFF8F6</color>
+    <color name="ft_surface">#FFF8F6</color>
+    <color name="ft_on_surface">#231A16</color>
+
+    <!-- Dark mode -->
+    <color name="ft_primary_dark">#FFB693</color>
+    <color name="ft_on_primary_dark">#561F00</color>
+    <color name="ft_primary_container_dark">#7A3000</color>
+    <color name="ft_on_primary_container_dark">#FFDBCB</color>
+    <color name="ft_secondary_dark">#E7BEAD</color>
+    <color name="ft_on_secondary_dark">#442A1F</color>
+    <color name="ft_secondary_container_dark">#5D4034</color>
+    <color name="ft_on_secondary_container_dark">#FFDBCE</color>
+    <color name="ft_background_dark">#1A110E</color>
+    <color name="ft_surface_dark">#1A110E</color>
+    <color name="ft_on_surface_dark">#F1DFD8</color>
+
+    <color name="ft_star">#FFB300</color>
+    <color name="ft_placeholder">#BDBDBD</color>
+</resources>

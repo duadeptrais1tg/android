@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chuỗi CHUNG. Chuỗi của từng phần đặt ở strings_auth.xml / strings_restaurant.xml / strings_review.xml -->
+<resources>
+    <string name="app_name">FoodTrip</string>
+
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_explore">Khám phá</string>
+    <string name="tab_tour">Lịch trình</string>
+    <string name="tab_profile">Cá nhân</string>
+
+    <string name="common_under_construction">Chức năng đang được phát triển</string>
+    <string name="common_save">Lưu</string>
+    <string name="common_cancel">Hủy</string>
+    <string name="common_delete">Xóa</string>
+    <string name="common_ok">OK</string>
+    <string name="common_image">Ảnh</string>
+    <string name="common_offline">Mất kết nối mạng – một số ảnh có thể không tải được</string>
+
+    <string name="channel_tour_reminder_name">Nhắc lịch trình</string>
+    <string name="channel_tour_reminder_desc">Thông báo nhắc trước giờ ghé quán trong lịch trình</string>
+    <string name="channel_tour_service_name">Chuyến đi đang diễn ra</string>
+    <string name="channel_tour_service_desc">Thông báo cố định khi đang theo dõi chuyến đi</string>
+</resources>
