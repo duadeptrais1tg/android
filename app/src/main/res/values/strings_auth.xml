@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Chuỗi phần A (Tài khoản). Prefix: auth_ -->
 <resources>
-    <string name="auth_placeholder">Phần A</string>
+    <!-- Splash -->
+    <string name="auth_splash_slogan">Đánh giá quán ăn – Du lịch ẩm thực</string>
+
+    <!-- Đăng nhập -->
+    <string name="auth_login_title">Đăng nhập</string>
+    <string name="auth_login_subtitle">Chào mừng bạn quay lại FoodTrip</string>
+    <string name="auth_username">Tên đăng nhập</string>
+    <string name="auth_password">Mật khẩu</string>
+    <string name="auth_remember_me">Ghi nhớ đăng nhập</string>
+    <string name="auth_login_button">Đăng nhập</string>
+    <string name="auth_no_account">Chưa có tài khoản? <b>Đăng ký</b></string>
+    <string name="auth_welcome">Xin chào, %1$s!</string>
+    <string name="auth_login_failed">Sai tên đăng nhập hoặc mật khẩu</string>
+    <string name="auth_demo_accounts">Tài khoản thử: admin / admin123 – nguyenvana / 123456</string>
+
+    <!-- Đăng ký -->
+    <string name="auth_register_title">Tạo tài khoản</string>
+    <string name="auth_full_name">Họ và tên</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_phone">Số điện thoại (không bắt buộc)</string>
+    <string name="auth_confirm_password">Nhập lại mật khẩu</string>
+    <string name="auth_register_button">Đăng ký</string>
+    <string name="auth_register_success">Đăng ký thành công, mời bạn đăng nhập</string>
+    <string name="auth_register_failed">Không thể tạo tài khoản, vui lòng thử lại</string>
+    <string name="auth_username_helper">4–20 ký tự: chữ không dấu, số, dấu gạch dưới</string>
+
+    <!-- Lỗi kiểm tra dữ liệu -->
+    <string name="auth_error_required">Không được để trống</string>
+    <string name="auth_error_username_format">Chỉ gồm 4–20 ký tự a-z, 0-9, _</string>
+    <string name="auth_error_username_taken">Tên đăng nhập đã tồn tại</string>
+    <string name="auth_error_email">Email không đúng định dạng</string>
+    <string name="auth_error_phone">Số điện thoại phải gồm 10 chữ số, bắt đầu bằng 0</string>
+    <string name="auth_error_password_short">Mật khẩu phải có ít nhất 6 ký tự</string>
+    <string name="auth_error_password_mismatch">Mật khẩu nhập lại không khớp</string>
 </resources>
