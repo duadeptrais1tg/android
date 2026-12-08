@@ -1,18 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Chuỗi giao diện phần B (Quán ăn & Điểm đến). Bắt buộc dùng prefix: rest_ -->
 <resources>
+    <!-- ===== Trang chủ (HomeFragment) ===== -->
     <string name="rest_home_title">FoodTrip – Quán ngon</string>
     <string name="rest_search_hint">Tìm tên quán, món ăn, địa chỉ…</string>
     <string name="rest_all_areas">Tất cả khu vực</string>
     <string name="rest_all_categories">Tất cả</string>
 
-    <!-- Tùy chọn sắp xếp -->
     <string name="rest_sort_newest">Mới nhất</string>
     <string name="rest_sort_rating">Điểm cao nhất</string>
     <string name="rest_sort_reviews">Nhiều đánh giá</string>
     <string name="rest_sort_name">Tên A – Z</string>
 
-    <!-- Nút & Thông báo trên Trang chủ -->
     <string name="rest_toggle_layout_desc">Đổi chế độ xem danh sách / lưới</string>
     <string name="rest_fab_add">Thêm quán</string>
     <string name="rest_fav_desc">Yêu thích</string>
@@ -23,8 +22,41 @@
     <string name="rest_area_category_format">%1$s • %2$s</string>
     <string name="rest_result_count">%1$d quán ăn</string>
 
-    <!-- Trạng thái rỗng -->
     <string name="rest_empty_title">Không tìm thấy quán ăn phù hợp</string>
     <string name="rest_empty_subtitle">Hãy thử đổi từ khóa hoặc chọn khu vực / loại món khác</string>
     <string name="rest_clear_filters">Xóa bộ lọc</string>
+
+    <!-- ===== Chi tiết quán (RestaurantDetailActivity) ===== -->
+    <string name="rest_detail_title">Chi tiết quán ăn</string>
+    <string name="rest_not_found">Không tìm thấy thông tin quán ăn</string>
+    <string name="rest_detail_rating_summary">%1$.1f (%2$d đánh giá)</string>
+    <string name="rest_detail_no_reviews">Chưa có đánh giá</string>
+    <string name="rest_detail_info_section">Thông tin quán</string>
+    <string name="rest_detail_desc_section">Giới thiệu</string>
+    <string name="rest_detail_reviews_section">Đánh giá từ thực khách</string>
+    <string name="rest_detail_no_info">Đang cập nhật</string>
+
+    <!-- Nút hành động & Intent ngầm định -->
+    <string name="rest_action_call">Gọi điện</string>
+    <string name="rest_action_directions">Chỉ đường</string>
+    <string name="rest_action_share">Chia sẻ</string>
+    <string name="rest_action_favorite">Yêu thích</string>
+    <string name="rest_action_favorited">Đã thích</string>
+    <string name="rest_action_write_review">Viết đánh giá</string>
+    <string name="rest_action_add_tour">Thêm vào lịch trình</string>
+
+    <string name="rest_no_phone">Quán chưa cập nhật số điện thoại</string>
+    <string name="rest_no_dialer_app">Thiết bị không hỗ trợ ứng dụng gọi điện</string>
+    <string name="rest_no_location">Quán chưa có tọa độ hoặc địa chỉ để chỉ đường</string>
+    <string name="rest_no_map_app">Không tìm thấy ứng dụng bản đồ hoặc trình duyệt</string>
+    <string name="rest_share_chooser_title">Chia sẻ quán ăn qua</string>
+    <string name="rest_share_subject">Gợi ý quán ngon trên FoodTrip: %1$s</string>
+    <string name="rest_share_template">🍜 %1$s (%2$s)\n📍 Địa chỉ: %3$s\n💰 Khoảng giá: %4$s\n📞 SĐT: %5$s\n— Chia sẻ từ ứng dụng FoodTrip</string>
+
+    <!-- Options Menu Admin (Sửa / Xóa) -->
+    <string name="rest_menu_edit">Sửa quán</string>
+    <string name="rest_menu_delete">Xóa quán</string>
+    <string name="rest_delete_confirm_title">Xóa quán ăn?</string>
+    <string name="rest_delete_confirm_msg">Bạn có chắc chắn muốn xóa \"%1$s\"? Mọi đánh giá thuộc quán này cũng sẽ bị xóa.</string>
+    <string name="rest_deleted_toast">Đã xóa quán ăn</string>
 </resources>
