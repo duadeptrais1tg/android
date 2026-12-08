@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Nền Đà Nẵng: trời xanh biển rộng & Cầu Rồng vàng -->
+    <path android:fillColor="#E1F5FE" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#B3E5FC" android:pathData="M0,90h320v50h-320z" />
+    <!-- Núi Sơn Trà xa xa -->
+    <path android:fillColor="#81C784" android:pathData="M170,135c35,-42 95,-45 150,0z" />
+    <!-- Sông Hàn / Biển Mỹ Khê -->
+    <path android:fillColor="#0288D1" android:pathData="M0,135h320v65h-320z" />
+    <path android:fillColor="#4FC3F7" android:pathData="M25,160h80v4h-80zM160,175h110v4h-110z" />
+    <!-- Nhịp vòm Cầu Rồng -->
+    <path android:fillColor="#FFB300" android:pathData="M20,132c25,-36 65,-36 90,0h-12c-18,-24 -48,-24 -66,0z" />
+    <path android:fillColor="#FFB300" android:pathData="M110,132c25,-42 75,-42 100,0h-12c-18,-28 -58,-28 -76,0z" />
+    <path android:fillColor="#FFB300" android:pathData="M210,132c20,-28 52,-28 72,0h-12c-13,-16 -35,-16 -48,0z" />
+    <path android:fillColor="#546E7A" android:pathData="M0,131h320v7h-320z" />
+</vector>

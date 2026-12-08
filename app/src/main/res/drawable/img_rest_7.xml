@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Hải sản tươi sống biển Đà Nẵng -->
+    <path android:fillColor="#E0F7FA" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#B2EBF2" android:pathData="M160,104m-74,0a74,74 0,1 1,148 0a74,74 0,1 1,-148 0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M160,104m-58,0a58,58 0,1 1,116 0a58,58 0,1 1,-116 0" />
+    <!-- Tôm hùm / cua đỏ cam & chanh tươi -->
+    <path android:fillColor="#FF5722" android:pathData="M120,102c18,-26 62,-26 80,0c-18,22 -62,22 -80,0z" />
+    <path android:fillColor="#E64A19" android:pathData="M196,102l20,-14v28z" />
+    <path android:fillColor="#FDD835" android:pathData="M142,130m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path android:fillColor="#43A047" android:pathData="M174,132m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+</vector>

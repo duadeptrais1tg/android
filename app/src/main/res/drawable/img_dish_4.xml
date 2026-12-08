@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bún bò Huế -->
+    <path android:fillColor="#FFEBEE" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#C62828" android:pathData="M94,106h132c-8,34 -34,50 -66,50s-58,-16 -66,-50z" />
+    <path android:fillColor="#FF8A65" android:pathData="M94,106a66,18 0,1 0,132 0a66,18 0,1 0,-132 0" />
+    <path android:fillColor="#FFF9C4" android:pathData="M124,102h72v7h-72z" />
+    <path android:fillColor="#388E3C" android:pathData="M160,96m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+</vector>

@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Phở bò truyền thống Hà Nội -->
+    <path android:fillColor="#FBE9E7" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFCCBC" android:pathData="M160,105m-76,0a76,76 0,1 1,152 0a76,76 0,1 1,-152 0" />
+    <!-- Tô phở nóng -->
+    <path android:fillColor="#D84315" android:pathData="M88,108h144c-6,36 -36,56 -72,56s-66,-20 -72,-56z" />
+    <path android:fillColor="#FFF8E1" android:pathData="M88,108a72,22 0,1 0,144 0a72,22 0,1 0,-144 0" />
+    <path android:fillColor="#FFE082" android:pathData="M104,108a56,15 0,1 0,112 0a56,15 0,1 0,-112 0" />
+    <!-- Hành lá & thịt bò -->
+    <path android:fillColor="#8D6E63" android:pathData="M125,104h26v8h-26zM165,107h28v8h-28z" />
+    <path android:fillColor="#43A047" android:pathData="M148,98m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0M176,100m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <!-- Đũa -->
+    <path android:fillColor="#5D4037" android:pathData="M175,52l68,26l-3,6l-68,-26zM182,42l66,30l-3,6l-66,-30z" />
+</vector>

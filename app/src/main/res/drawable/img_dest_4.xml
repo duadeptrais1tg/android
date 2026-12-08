@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Nền Hội An: tường vàng cổ kính & đèn lồng rực rỡ -->
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h320v200h-320z" />
+    <!-- Sông Hoài -->
+    <path android:fillColor="#26A69A" android:pathData="M0,150h320v50h-320z" />
+    <!-- Dãy nhà cổ tường vàng mái ngói âm dương -->
+    <path android:fillColor="#FFD54F" android:pathData="M25,95h85v55h-85zM115,85h90v65h-90zM210,98h85v52h-85z" />
+    <path android:fillColor="#8D6E63" android:pathData="M18,95l50,-22l50,22zM108,85l52,-24l52,24zM204,98l48,-20l48,20z" />
+    <path android:fillColor="#6D4C41" android:pathData="M55,115h24v35h-24zM148,110h24v40h-24zM240,118h22v32h-22z" />
+    <!-- Dây đèn lồng Hội An -->
+    <path android:fillColor="#E53935" android:pathData="M65,42m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path android:fillColor="#FB8C00" android:pathData="M160,36m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0" />
+    <path android:fillColor="#43A047" android:pathData="M255,44m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+</vector>

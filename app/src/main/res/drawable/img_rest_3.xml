@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Cà phê trứng phố cổ -->
+    <path android:fillColor="#EFEBE9" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#D7CCC8" android:pathData="M85,152h150v12h-150z" />
+    <!-- Tách cà phê & lớp kem trứng vàng bông -->
+    <path android:fillColor="#6D4C41" android:pathData="M110,78h92v52c0,16 -14,26 -46,26s-46,-10 -46,-26z" />
+    <path android:fillColor="#6D4C41" android:pathData="M202,90h18c10,0 16,8 16,18s-6,18 -16,18h-18v-10h14c5,0 8,-4 8,-8s-3,-8 -8,-8h-14z" />
+    <path android:fillColor="#FFD54F" android:pathData="M110,78a46,14 0,1 0,92 0a46,14 0,1 0,-92 0" />
+    <!-- Khói thơm -->
+    <path android:fillColor="#BCAAA4" android:pathData="M144,36h5v22h-5zM164,30h5v28h-5z" />
+</vector>

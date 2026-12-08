@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Nền Huế: tím hoàng hôn mộng mơ -->
+    <path android:fillColor="#F3E5F5" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#E1BEE7" android:pathData="M0,95h320v55h-320z" />
+    <!-- Sông Hương -->
+    <path android:fillColor="#9575CD" android:pathData="M0,145h320v55h-320z" />
+    <path android:fillColor="#B39DDB" android:pathData="M35,168h95v4h-95zM190,180h90v4h-90z" />
+    <!-- Mặt trời hoàng hôn -->
+    <path android:fillColor="#FFAB91" android:pathData="M75,55m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Ngọ Môn Kinh Thành Huế -->
+    <path android:fillColor="#7E57C2" android:pathData="M85,112h150v33h-150z" />
+    <path android:fillColor="#4527A0" android:pathData="M122,124a14,14 0,0 1,28 0v21h-28zM170,124a14,14 0,0 1,28 0v21h-28z" />
+    <path android:fillColor="#FFB300" android:pathData="M108,88h104v24h-104z" />
+    <path android:fillColor="#D84315" android:pathData="M96,88l64,-22l64,22z" />
+</vector>

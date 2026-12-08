@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Hải sản biển Cửa Đại Hội An -->
+    <path android:fillColor="#E0F2F1" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#80CBC4" android:pathData="M160,104m-74,0a74,74 0,1 1,148 0a74,74 0,1 1,-148 0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M160,104m-56,0a56,56 0,1 1,112 0a56,56 0,1 1,-112 0" />
+    <!-- Cá nướng sả nghệ & rau thơm -->
+    <path android:fillColor="#F57C00" android:pathData="M114,104c20,-24 64,-24 84,0c-20,24 -64,24 -84,0z" />
+    <path android:fillColor="#E65100" android:pathData="M196,104l18,-13v26z" />
+    <path android:fillColor="#43A047" android:pathData="M148,130m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0M172,130m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+</vector>

@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Nền Hà Nội: chiều thu vàng cam ấm -->
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFE0B2" android:pathData="M0,120h320v80h-320z" />
+    <!-- Mặt trời chiều Hồ Gươm -->
+    <path android:fillColor="#FFB74D" android:pathData="M245,58m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+    <!-- Mặt nước Hồ Gươm xanh ngọc -->
+    <path android:fillColor="#80CBC4" android:pathData="M0,142h320v58h-320z" />
+    <path android:fillColor="#4DB6AC" android:pathData="M20,162h110v4h-110zM185,175h105v4h-105z" />
+    <!-- Đảo & Tháp Rùa -->
+    <path android:fillColor="#66BB6A" android:pathData="M95,142c20,-14 110,-14 130,0z" />
+    <path android:fillColor="#D84315" android:pathData="M138,112h44v30h-44z" />
+    <path android:fillColor="#BF360C" android:pathData="M132,112l28,-13l28,13z" />
+    <path android:fillColor="#E64A19" android:pathData="M144,90h32v14h-32z" />
+    <path android:fillColor="#BF360C" android:pathData="M139,90l21,-11l21,11z" />
+    <path android:fillColor="#FFF8E1" android:pathData="M148,120h8v14h-8zM164,120h8v14h-8z" />
+</vector>
