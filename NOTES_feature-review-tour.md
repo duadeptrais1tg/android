@@ -20,11 +20,10 @@ Class `tour/BootReceiver.java` đã viết xong nhưng chỉ chạy khi Manifest
 ```
 (`exported="true"` vì broadcast BOOT_COMPLETED do hệ thống gửi; receiver chỉ xử lý đúng action đó.)
 
-### 1.2 Khác biệt giữa prompt và code khung (mình đã bám theo code khung)
-| Prompt nói | Code thật | Cách mình xử lý |
-|---|---|---|
-| `Constants.PREF_NOTIFY_ENABLED` | `Constants.PREFS_SETTINGS` + `KEY_NOTIFICATIONS_ENABLED` | Receiver đọc `getSharedPreferences(PREFS_SETTINGS).getBoolean(KEY_NOTIFICATIONS_ENABLED, true)` (mặc định BẬT). **A cần ghi đúng khóa này** khi làm công tắc ở Cài đặt. |
-| `ImageUtils.copyToInternalStorage` | không có (ImageUtils là file chung) | Viết hàm riêng `copyToInternalStorage` trong `WriteReviewActivity`, chép ảnh vào `filesDir/review_images/`, lưu `file://...` vào cột `image`. |
+### 1.2 Đã khớp với `main` mới
+`main` đã thêm `Constants.PREF_NOTIFY_ENABLED` và `ImageUtils.copyToInternalStorage`; phần C đã dùng đúng 2 thứ này
+(`TourReminderReceiver` đọc `PREF_NOTIFY_ENABLED`, mặc định bật; `WriteReviewActivity` gọi `ImageUtils.copyToInternalStorage`).
+A cần ghi đúng khóa `PREF_NOTIFY_ENABLED` ở Cài đặt.
 
 ### 1.3 Gợi ý cho B
 - `ReviewListFragment` có chiều cao `wrap_content` và RecyclerView không tự cuộn → nên đặt fragment trong **`NestedScrollView`** của trang chi tiết quán.
@@ -57,7 +56,7 @@ Class `tour/BootReceiver.java` đã viết xong nhưng chỉ chạy khi Manifest
 | PopupMenu | `review/ReviewAdapter.java` (`showPopup`), `tour/TourStopAdapter.java` |
 | AlertDialog | `ReviewListFragment` (xóa), `WriteReviewActivity` (xác nhận Back), `TourFragment` (tạo chuyến), `AddTourStopActivity` (giải thích quyền) |
 | DatePickerDialog / TimePickerDialog | `tour/TourFragment.java` / `tour/AddTourStopActivity.java` |
-| registerForActivityResult (chọn ảnh, xin quyền) | `WriteReviewActivity` (`GetContent`), `AddTourStopActivity` (`RequestPermission`) |
+| registerForActivityResult (chọn ảnh, xin quyền) | `WriteReviewActivity` (`GetContent` + `ImageUtils.copyToInternalStorage`), `AddTourStopActivity` (`RequestPermission`) |
 | setResult / finish | `WriteReviewActivity.save()`, `AddTourStopActivity.saveStop()` |
 | OnBackPressedDispatcher | `WriteReviewActivity` (`backCallback`) |
 | SQLite: AVG, COUNT, GROUP BY | `db/ReviewDao.java` (`getAverageRating`, `countByRestaurant`, `getStarCounts`) |

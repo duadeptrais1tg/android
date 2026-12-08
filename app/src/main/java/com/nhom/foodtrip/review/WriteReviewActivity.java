@@ -1,6 +1,5 @@
 package com.nhom.foodtrip.review;
 
-import android.net.Uri;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
@@ -31,10 +30,6 @@ import com.nhom.foodtrip.util.Constants;
 import com.nhom.foodtrip.util.ImageUtils;
 import com.nhom.foodtrip.util.SessionManager;
 
-import java.io.File;
-import java.io.FileOutputStream;
-import java.io.InputStream;
-import java.io.OutputStream;
 
 /**
  * (Phần C) Viết / sửa đánh giá.
@@ -68,7 +63,7 @@ public class WriteReviewActivity extends AppCompatActivity {
     private final ActivityResultLauncher<String> pickImageLauncher = registerForActivityResult(
             new ActivityResultContracts.GetContent(), uri -> {
                 if (uri == null) return; // người dùng bấm hủy
-                String saved = copyToInternalStorage(uri);
+                String saved = ImageUtils.copyToInternalStorage(this, uri); // hàm dùng chung (ImageUtils)
                 if (saved == null) {
                     Toast.makeText(this, R.string.review_write_photo_error, Toast.LENGTH_SHORT).show();
                     return;
@@ -246,29 +241,6 @@ public class WriteReviewActivity extends AppCompatActivity {
         dirty = false;
         setResult(RESULT_OK); // báo cho màn hình gọi biết đã lưu
         finish();
-    }
-
-    /**
-     * Chép ảnh người dùng chọn vào bộ nhớ trong của app (filesDir) để ảnh còn dùng được
-     * dù ảnh gốc bị xóa/đổi quyền. Trả về chuỗi "file://..." lưu vào cột image, hoặc null nếu lỗi.
-     * (File nhỏ nên làm trên main thread; ảnh lớn nên chuyển sang luồng nền.)
-     */
-    private String copyToInternalStorage(Uri source) {
-        File dir = new File(getFilesDir(), "review_images");
-        if (!dir.exists() && !dir.mkdirs()) return null;
-        File target = new File(dir, "review_" + System.currentTimeMillis() + ".jpg");
-        try (InputStream in = getContentResolver().openInputStream(source);
-             OutputStream out = new FileOutputStream(target)) {
-            if (in == null) return null;
-            byte[] buffer = new byte[8192];
-            int len;
-            while ((len = in.read(buffer)) != -1) {
-                out.write(buffer, 0, len);
-            }
-            return Uri.fromFile(target).toString();
-        } catch (Exception e) {
-            return null;
-        }
     }
 
     /** Nút Up (mũi tên ← trên toolbar) đi qua cùng cơ chế Back để cũng hiện hộp thoại xác nhận. */

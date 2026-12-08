@@ -39,7 +39,7 @@ public class TourReminderReceiver extends BroadcastReceiver {
 
         // 1. Công tắc thông báo trong Cài đặt (phần A) đang tắt -> không hiện gì
         SharedPreferences prefs = context.getSharedPreferences(Constants.PREFS_SETTINGS, Context.MODE_PRIVATE);
-        if (!prefs.getBoolean(Constants.KEY_NOTIFICATIONS_ENABLED, true)) return;
+        if (!prefs.getBoolean(Constants.PREF_NOTIFY_ENABLED, true)) return;
 
         // 2. Android 13+: chưa được cấp POST_NOTIFICATIONS thì không thể hiện thông báo
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
