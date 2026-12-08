@@ -1,5 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Chuỗi phần B (Quán ăn & điểm đến). Prefix: rest_ -->
+<!-- Chuỗi giao diện phần B (Quán ăn & Điểm đến). Bắt buộc dùng prefix: rest_ -->
 <resources>
-    <string name="rest_placeholder">Phần B</string>
+    <string name="rest_home_title">FoodTrip – Quán ngon</string>
+    <string name="rest_search_hint">Tìm tên quán, món ăn, địa chỉ…</string>
+    <string name="rest_all_areas">Tất cả khu vực</string>
+    <string name="rest_all_categories">Tất cả</string>
+
+    <!-- Tùy chọn sắp xếp -->
+    <string name="rest_sort_newest">Mới nhất</string>
+    <string name="rest_sort_rating">Điểm cao nhất</string>
+    <string name="rest_sort_reviews">Nhiều đánh giá</string>
+    <string name="rest_sort_name">Tên A – Z</string>
+
+    <!-- Nút & Thông báo trên Trang chủ -->
+    <string name="rest_toggle_layout_desc">Đổi chế độ xem danh sách / lưới</string>
+    <string name="rest_fab_add">Thêm quán</string>
+    <string name="rest_fav_desc">Yêu thích</string>
+    <string name="rest_fav_login_required">Vui lòng đăng nhập để lưu quán yêu thích</string>
+    <string name="rest_fav_added">Đã thêm vào danh sách yêu thích</string>
+    <string name="rest_fav_removed">Đã bỏ khỏi danh sách yêu thích</string>
+    <string name="rest_rating_format">%1$.1f (%2$d)</string>
+    <string name="rest_area_category_format">%1$s • %2$s</string>
+    <string name="rest_result_count">%1$d quán ăn</string>
+
+    <!-- Trạng thái rỗng -->
+    <string name="rest_empty_title">Không tìm thấy quán ăn phù hợp</string>
+    <string name="rest_empty_subtitle">Hãy thử đổi từ khóa hoặc chọn khu vực / loại món khác</string>
+    <string name="rest_clear_filters">Xóa bộ lọc</string>
 </resources>
