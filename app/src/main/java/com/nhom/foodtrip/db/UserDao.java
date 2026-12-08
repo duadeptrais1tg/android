@@ -91,6 +91,22 @@ public class UserDao {
         return db.update(TABLE, cv, COL_ID + " = ?", new String[]{String.valueOf(userId)});
     }
 
+    /**
+     * Sửa hồ sơ: chỉ cập nhật các cột người dùng được phép sửa.
+     * KHÔNG đụng tới username, password_hash, role (tránh tự nâng quyền admin).
+     *   UPDATE users SET full_name=?, email=?, phone=?, avatar_uri=? WHERE id=?
+     * @return số dòng bị thay đổi (1 = thành công).
+     */
+    public int updateProfile(User user) {
+        SQLiteDatabase db = helper.getWritableDatabase();
+        ContentValues cv = new ContentValues();
+        cv.put(COL_FULL_NAME, user.getFullName());
+        cv.put(COL_EMAIL, user.getEmail());
+        cv.put(COL_PHONE, user.getPhone());
+        cv.put(COL_AVATAR_URI, user.getAvatarUri());
+        return db.update(TABLE, cv, COL_ID + " = ?", new String[]{String.valueOf(user.getId())});
+    }
+
     // ===== Chuyển đổi giữa đối tượng User và dữ liệu SQLite =====
 
     /** User -> ContentValues (cặp tên cột - giá trị) để insert/update. */
