@@ -21,7 +21,6 @@ import com.nhom.foodtrip.db.ReviewDao;
 import com.nhom.foodtrip.db.UserDao;
 import com.nhom.foodtrip.model.User;
 import com.nhom.foodtrip.review.MyReviewsActivity;
-import com.nhom.foodtrip.util.ImageUtils;
 import com.nhom.foodtrip.util.SessionManager;
 
 /**
@@ -116,21 +115,8 @@ public class ProfileFragment extends Fragment {
         tvReviewCount.setText(getResources().getQuantityString(
                 R.plurals.auth_review_count, reviewCount, reviewCount));
 
-        showAvatar(user.getAvatarUri());
-    }
-
-    /** Có ảnh -> hiển thị ảnh (cắt vừa khung tròn); chưa có -> icon người mặc định. */
-    private void showAvatar(String avatarUri) {
-        if (avatarUri == null || avatarUri.isEmpty()) {
-            int pad = (int) (16 * getResources().getDisplayMetrics().density);
-            ivAvatar.setPadding(pad, pad, pad, pad);
-            ivAvatar.setScaleType(ImageView.ScaleType.FIT_CENTER);
-            ivAvatar.setImageResource(R.drawable.ic_nav_profile);
-        } else {
-            ivAvatar.setPadding(0, 0, 0, 0);
-            ivAvatar.setScaleType(ImageView.ScaleType.CENTER_CROP);
-            ImageUtils.load(requireContext(), avatarUri, ivAvatar);
-        }
+        // Có ảnh -> cắt vừa khung tròn; chưa có -> icon người mặc định
+        AuthFormUtils.bindAvatar(ivAvatar, user.getAvatarUri());
     }
 
     /** Gán icon, chữ và sự kiện click cho 1 dòng menu (layout item_auth_menu_row). */

@@ -2,8 +2,11 @@ package com.nhom.foodtrip.auth;
 
 import android.text.Editable;
 import android.text.TextWatcher;
+import android.widget.ImageView;
 
 import com.google.android.material.textfield.TextInputLayout;
+import com.nhom.foodtrip.R;
+import com.nhom.foodtrip.util.ImageUtils;
 
 import java.util.Locale;
 
@@ -20,6 +23,24 @@ final class AuthFormUtils {
     static final int MIN_PASSWORD_LENGTH = 6;
     /** SĐT Việt Nam: 10 chữ số, bắt đầu bằng 0. */
     static final String PHONE_REGEX = "^0\\d{9}$";
+
+    /**
+     * Hiển thị ảnh đại diện (dùng chung cho tab Cá nhân và màn Sửa hồ sơ):
+     * có ảnh -> cắt vừa khung; chưa có -> icon người mặc định, có lề xung quanh.
+     */
+    static void bindAvatar(ImageView iv, String avatarUri) {
+        if (avatarUri == null || avatarUri.isEmpty()) {
+            int pad = Math.round(16 * iv.getResources().getDisplayMetrics().density); // 16dp -> px
+            iv.setPadding(pad, pad, pad, pad);
+            iv.setScaleType(ImageView.ScaleType.FIT_CENTER);
+            com.bumptech.glide.Glide.with(iv).clear(iv); // hủy lệnh tải ảnh cũ (nếu có)
+            iv.setImageResource(R.drawable.ic_nav_profile);
+        } else {
+            iv.setPadding(0, 0, 0, 0);
+            iv.setScaleType(ImageView.ScaleType.CENTER_CROP);
+            ImageUtils.load(iv.getContext(), avatarUri, iv);
+        }
+    }
 
     /** Lấy chữ trong ô nhập (đã cắt khoảng trắng 2 đầu), không bao giờ trả về null. */
     static String textOf(TextInputLayout til) {

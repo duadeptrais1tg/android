@@ -68,4 +68,15 @@
     <string name="auth_change_password_button">Đổi mật khẩu</string>
     <string name="auth_change_password_success">Đổi mật khẩu thành công</string>
     <string name="auth_change_password_failed">Không thể đổi mật khẩu, vui lòng thử lại</string>
+
+    <!-- Sửa hồ sơ -->
+    <string name="auth_edit_profile_title">Sửa hồ sơ</string>
+    <string name="auth_change_avatar">Đổi ảnh</string>
+    <string name="auth_remove_avatar">Xóa ảnh</string>
+    <string name="auth_username_readonly_helper">Tên đăng nhập không thể thay đổi</string>
+    <string name="auth_save_profile">Lưu thay đổi</string>
+    <string name="auth_profile_saved">Đã lưu hồ sơ</string>
+    <string name="auth_profile_save_failed">Không thể lưu hồ sơ, vui lòng thử lại</string>
+    <string name="auth_avatar_copy_failed">Không đọc được ảnh đã chọn</string>
+    <string name="auth_avatar_changed_hint">Ảnh mới sẽ được lưu khi bấm "Lưu thay đổi"</string>
 </resources>
