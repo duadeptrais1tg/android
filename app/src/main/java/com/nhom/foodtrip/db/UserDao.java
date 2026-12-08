@@ -78,6 +78,19 @@ public class UserDao {
         }
     }
 
+    /**
+     * Đổi mật khẩu: chỉ cập nhật cột password_hash của 1 user.
+     * db.update(bảng, giá trị mới, điều kiện WHERE, tham số) tương đương:
+     *   UPDATE users SET password_hash = ? WHERE id = ?
+     * @return số dòng bị thay đổi (1 = thành công).
+     */
+    public int updatePassword(long userId, String newPasswordHash) {
+        SQLiteDatabase db = helper.getWritableDatabase();
+        ContentValues cv = new ContentValues();
+        cv.put(COL_PASSWORD_HASH, newPasswordHash);
+        return db.update(TABLE, cv, COL_ID + " = ?", new String[]{String.valueOf(userId)});
+    }
+
     // ===== Chuyển đổi giữa đối tượng User và dữ liệu SQLite =====
 
     /** User -> ContentValues (cặp tên cột - giá trị) để insert/update. */
