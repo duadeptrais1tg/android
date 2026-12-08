@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Style hình dạng riêng của phần C (không phụ thuộc tên style có/không có trong thư viện Material) -->
+<resources>
+    <!-- Bo tròn hoàn toàn (avatar) -->
+    <style name="ShapeAppearanceOverlay.FoodTrip.ReviewCircle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Bo góc vừa (ảnh đính kèm) -->
+    <style name="ShapeAppearanceOverlay.FoodTrip.ReviewRounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>

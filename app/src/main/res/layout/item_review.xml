@@ -20,7 +20,7 @@
             android:layout_height="44dp"
             android:contentDescription="@string/review_avatar_desc"
             android:scaleType="centerCrop"
-            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Material3.Corner.Full" />
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.FoodTrip.ReviewCircle" />
 
         <LinearLayout
             android:layout_width="0dp"
@@ -92,7 +92,7 @@
                 android:contentDescription="@string/review_photo_desc"
                 android:scaleType="centerCrop"
                 android:visibility="gone"
-                app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Material3.Corner.Medium" />
+                app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.FoodTrip.ReviewRounded" />
         </LinearLayout>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>
