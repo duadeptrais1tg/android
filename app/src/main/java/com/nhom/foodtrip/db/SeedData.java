@@ -54,8 +54,22 @@ final class SeedData {
         db.insert(UserDao.TABLE, null, UserDao.toContentValues(u));
     }
 
+    /**
+     * Quán yêu thích mẫu (id quán theo dữ liệu mẫu của phần B):
+     *  - nguyenvana (id 2): quán 1, 3, 5
+     *  - tranthib   (id 3): quán 2, 4
+     * created_at lùi dần từng giờ để danh sách có thứ tự "mới thích nhất" rõ ràng.
+     * Bảng favorites không có khóa ngoại nên dù quán chưa tồn tại cũng không lỗi
+     * (RestaurantDao.getByIds tự bỏ qua id không có).
+     */
     static void seedFavorites(SQLiteDatabase db) {
-        // TODO phần A
+        long now = System.currentTimeMillis();
+        long hour = 60L * 60 * 1000;
+        FavoriteDao.insert(db, 2, 1, now - hour);
+        FavoriteDao.insert(db, 2, 3, now - 2 * hour);
+        FavoriteDao.insert(db, 2, 5, now - 3 * hour);
+        FavoriteDao.insert(db, 3, 2, now - hour);
+        FavoriteDao.insert(db, 3, 4, now - 2 * hour);
     }
 
     // ===== Phần B =====

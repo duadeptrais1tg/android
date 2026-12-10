@@ -79,4 +79,15 @@
     <string name="auth_profile_save_failed">Không thể lưu hồ sơ, vui lòng thử lại</string>
     <string name="auth_avatar_copy_failed">Không đọc được ảnh đã chọn</string>
     <string name="auth_avatar_changed_hint">Ảnh mới sẽ được lưu khi bấm "Lưu thay đổi"</string>
+
+    <!-- Quán yêu thích -->
+    <string name="auth_favorites_title">Quán yêu thích</string>
+    <string name="auth_favorites_swipe_hint">Vuốt sang trái để bỏ yêu thích</string>
+    <string name="auth_favorites_empty_title">Chưa có quán yêu thích nào</string>
+    <string name="auth_favorites_empty_message">Bấm biểu tượng ♥ ở Trang chủ hoặc trang chi tiết quán để lưu lại những quán bạn thích.</string>
+    <string name="auth_favorite_removed">Đã bỏ "%1$s" khỏi yêu thích</string>
+    <string name="auth_undo">Hoàn tác</string>
+    <string name="auth_favorite_rating">★ %1$.1f · %2$d đánh giá</string>
+    <string name="auth_favorite_no_rating">Chưa có đánh giá</string>
+    <string name="auth_favorite_meta">%1$s · %2$s</string>
 </resources>
