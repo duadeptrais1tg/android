@@ -52,6 +52,11 @@
     <string name="auth_menu_my_reviews">Đánh giá của tôi</string>
     <string name="auth_menu_settings">Cài đặt</string>
     <string name="auth_menu_logout">Đăng xuất</string>
+    <string name="auth_menu_about">Giới thiệu</string>
+
+    <!-- Theo dõi mạng -->
+    <string name="auth_offline_banner">Bạn đang offline – dữ liệu vẫn xem được vì lưu trên máy</string>
+    <string name="auth_back_online">Đã có kết nối mạng trở lại</string>
 
     <!-- Đăng xuất -->
     <string name="auth_logout_title">Đăng xuất?</string>

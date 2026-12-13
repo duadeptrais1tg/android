@@ -106,7 +106,7 @@ public class SettingsActivity extends AppCompatActivity {
         findViewById(R.id.row_notify).setOnClickListener(v -> switchNotify.toggle());
 
         setupRow(R.id.row_about, R.drawable.ic_auth_info, R.string.auth_settings_about,
-                v -> showAboutDialog());
+                v -> AboutDialog.show(this)); // dùng chung với menu ⋮ của MainActivity
         setupRow(R.id.row_reset, R.drawable.ic_auth_restore, R.string.auth_settings_reset,
                 v -> confirmReset());
     }
@@ -144,23 +144,6 @@ public class SettingsActivity extends AppCompatActivity {
         sw.setOnCheckedChangeListener(null);
         sw.setChecked(checked);
         sw.setOnCheckedChangeListener(listener);
-    }
-
-    // ======================= Giới thiệu nhóm =======================
-
-    private void showAboutDialog() {
-        String version = "1.0";
-        try {
-            version = getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
-        } catch (PackageManager.NameNotFoundException ignored) {
-            // không xảy ra với chính app này
-        }
-        new MaterialAlertDialogBuilder(this)
-                .setTitle(R.string.auth_about_title)
-                .setIcon(R.mipmap.ic_launcher_round)
-                .setMessage(getString(R.string.auth_about_message, version))
-                .setPositiveButton(R.string.common_ok, null)
-                .show();
     }
 
     // ======================= Xóa dữ liệu & đặt lại =======================
