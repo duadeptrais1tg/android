@@ -90,4 +90,25 @@
     <string name="auth_favorite_rating">★ %1$.1f · %2$d đánh giá</string>
     <string name="auth_favorite_no_rating">Chưa có đánh giá</string>
     <string name="auth_favorite_meta">%1$s · %2$s</string>
+
+    <!-- Cài đặt -->
+    <string name="auth_settings_title">Cài đặt</string>
+    <string name="auth_settings_section_display">Giao diện</string>
+    <string name="auth_settings_section_notify">Thông báo</string>
+    <string name="auth_settings_section_other">Khác</string>
+    <string name="auth_settings_dark_mode">Chế độ tối</string>
+    <string name="auth_settings_dark_mode_desc">Giao diện nền tối, dễ nhìn vào ban đêm</string>
+    <string name="auth_settings_notify">Nhắc lịch trình</string>
+    <string name="auth_settings_notify_desc">Thông báo trước giờ ghé quán trong lịch trình</string>
+    <string name="auth_settings_notify_denied">Bạn đã từ chối quyền thông báo nên không thể bật nhắc lịch trình</string>
+    <string name="auth_settings_about">Giới thiệu nhóm</string>
+    <string name="auth_settings_reset">Xóa dữ liệu &amp; đặt lại</string>
+
+    <string name="auth_about_title">FoodTrip</string>
+    <string name="auth_about_message">Ứng dụng đánh giá quán ăn và du lịch ẩm thực.\nPhiên bản %1$s\n\nĐồ án môn Lập trình di động – Nhóm 3 người:\n• Thành viên A: Tài khoản, hồ sơ, yêu thích, cài đặt\n• Thành viên B: Quán ăn, điểm đến, món đặc sản\n• Thành viên C: Đánh giá, lịch trình</string>
+
+    <string name="auth_reset_title">Xóa dữ liệu &amp; đặt lại?</string>
+    <string name="auth_reset_message">Toàn bộ tài khoản mới, đánh giá, lịch trình, quán yêu thích và ảnh đã chọn sẽ bị xóa; ứng dụng trở về dữ liệu mẫu ban đầu và bạn sẽ phải đăng nhập lại.\n\nKhông thể hoàn tác thao tác này.</string>
+    <string name="auth_reset_confirm">Xóa &amp; đặt lại</string>
+    <string name="auth_reset_done">Đã đặt lại dữ liệu mẫu</string>
 </resources>

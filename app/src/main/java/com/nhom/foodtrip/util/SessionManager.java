@@ -86,6 +86,11 @@ public class SessionManager {
         return prefs.getString(KEY_LAST_USERNAME, null);
     }
 
+    /** Xóa SẠCH mọi thứ đã lưu (dùng khi "Xóa dữ liệu & đặt lại" trong Cài đặt). */
+    public void clearAll() {
+        prefs.edit().clear().apply();
+    }
+
     /** Xóa phiên, nhưng giữ lại lựa chọn "ghi nhớ" và username gần nhất. */
     public void logout() {
         prefs.edit()
