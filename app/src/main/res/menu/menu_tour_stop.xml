@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menu PopupMenu (nút ⋮) của 1 điểm dừng -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_stop_delete"
+        android:title="@string/tour_stop_delete" />
+</menu>
