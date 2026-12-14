@@ -95,4 +95,20 @@
     <string name="rest_add_success">Đã thêm quán ăn mới thành công</string>
     <string name="rest_edit_success">Đã cập nhật thông tin quán ăn</string>
     <string name="rest_save_failed">Không thể lưu dữ liệu vào CSDL</string>
+
+    <!-- ===== Điểm đến & Đặc sản (DestinationFragment & DestinationDetailActivity) ===== -->
+    <string name="rest_dest_explore_title">Khám phá điểm đến</string>
+    <string name="rest_dest_explore_subtitle">Hành trình ẩm thực đặc sắc khắp mọi miền</string>
+    <string name="rest_dest_stats_format">%1$d đặc sản • %2$d quán ăn</string>
+    <string name="rest_dest_empty">Chưa có điểm đến du lịch nào</string>
+
+    <string name="rest_dest_detail_title">Chi tiết điểm đến</string>
+    <string name="rest_dest_not_found">Không tìm thấy thông tin điểm đến</string>
+    <string name="rest_dest_dishes_section">Món đặc sản nên thử</string>
+    <string name="rest_dest_dishes_hint">Chạm vào từng món để xem mô tả chi tiết</string>
+    <string name="rest_dest_dishes_empty">Chưa có món đặc sản nào cho điểm đến này</string>
+    <string name="rest_dest_restaurants_section">Quán ngon nổi bật tại %1$s</string>
+    <string name="rest_dest_restaurants_empty">Chưa có quán ăn nào gắn với điểm đến này</string>
+    <string name="rest_dest_dish_price_format">Giá tham khảo: %1$s</string>
+    <string name="rest_dest_dish_close">Đóng</string>
 </resources>
