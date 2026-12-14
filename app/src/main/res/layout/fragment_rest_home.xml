@@ -39,19 +39,19 @@
                 android:textSize="14sp" />
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- 2. Hàng chọn Khu vực (Spinner) + Sắp xếp (Spinner) + Nút chuyển List/Grid -->
+        <!-- 2. Hàng lọc 1: Chọn Khu vực / Quận (Spinner) + Khoảng giá (Spinner) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="12dp"
-            android:layout_marginTop="8dp"
+            android:layout_marginTop="6dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
-            <!-- Spinner Khu vực -->
+            <!-- Spinner Khu vực (Quận) -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="0dp"
-                android:layout_height="40dp"
+                android:layout_height="38dp"
                 android:layout_weight="1"
                 app:cardCornerRadius="10dp"
                 app:cardElevation="0dp"
@@ -66,11 +66,39 @@
                     android:paddingEnd="4dp" />
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- Spinner Mức giá -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="0dp"
+                app:strokeColor="?attr/colorOutlineVariant"
+                app:strokeWidth="1dp">
+
+                <Spinner
+                    android:id="@+id/spinner_rest_price"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingStart="6dp"
+                    android:paddingEnd="4dp" />
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <!-- 3. Hàng lọc 2: Sắp xếp (Spinner) + Nút Vòng quay ẩm thực + Nút chuyển List/Grid -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="12dp"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
             <!-- Spinner Sắp xếp -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="0dp"
-                android:layout_height="40dp"
-                android:layout_marginStart="8dp"
+                android:layout_height="38dp"
                 android:layout_weight="1"
                 app:cardCornerRadius="10dp"
                 app:cardElevation="0dp"
@@ -85,10 +113,28 @@
                     android:paddingEnd="4dp" />
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- Nút mở Vòng quay ẩm thực ngẫu nhiên -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_rest_food_wheel"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:layout_marginStart="8dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minWidth="0dp"
+                android:paddingHorizontal="12dp"
+                android:text="@string/rest_wheel_btn"
+                android:textSize="12sp"
+                app:cornerRadius="10dp"
+                app:icon="@drawable/ic_rest_wheel"
+                app:iconPadding="6dp"
+                app:iconSize="16dp" />
+
             <!-- Nút chuyển chế độ List <-> Grid -->
             <com.google.android.material.card.MaterialCardView
-                android:layout_width="40dp"
-                android:layout_height="40dp"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
                 android:layout_marginStart="8dp"
                 app:cardCornerRadius="10dp"
                 app:cardElevation="0dp"
@@ -101,7 +147,7 @@
                     android:layout_height="match_parent"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/rest_toggle_layout_desc"
-                    android:padding="8dp"
+                    android:padding="7dp"
                     android:src="@drawable/ic_rest_view_grid" />
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>

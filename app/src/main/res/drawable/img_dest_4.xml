@@ -3,16 +3,19 @@
     android:height="120dp"
     android:viewportWidth="320"
     android:viewportHeight="200">
-    <!-- Nền Hội An: tường vàng cổ kính & đèn lồng rực rỡ -->
-    <path android:fillColor="#FFF8E1" android:pathData="M0,0h320v200h-320z" />
-    <!-- Sông Hoài -->
-    <path android:fillColor="#26A69A" android:pathData="M0,150h320v50h-320z" />
-    <!-- Dãy nhà cổ tường vàng mái ngói âm dương -->
-    <path android:fillColor="#FFD54F" android:pathData="M25,95h85v55h-85zM115,85h90v65h-90zM210,98h85v52h-85z" />
-    <path android:fillColor="#8D6E63" android:pathData="M18,95l50,-22l50,22zM108,85l52,-24l52,24zM204,98l48,-20l48,20z" />
-    <path android:fillColor="#6D4C41" android:pathData="M55,115h24v35h-24zM148,110h24v40h-24zM240,118h22v32h-22z" />
-    <!-- Dây đèn lồng Hội An -->
-    <path android:fillColor="#E53935" android:pathData="M65,42m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
-    <path android:fillColor="#FB8C00" android:pathData="M160,36m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0" />
-    <path android:fillColor="#43A047" android:pathData="M255,44m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <!-- Công viên Bến Bạch Đằng & Cầu Ba Son - Quận 1, TP.HCM -->
+    <path android:fillColor="#FFE0B2" android:pathData="M0,0h320v115h-320z" />
+    <path android:fillColor="#FFAB91" android:pathData="M0,68h320v47h-320z" />
+    <!-- Mặt trời hoàng hôn trên sông Sài Gòn -->
+    <path android:fillColor="#FF7043" android:pathData="M72,62m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <!-- Trụ tháp dây văng Cầu Ba Son -->
+    <path android:fillColor="#FFFFFF" android:pathData="M204,30l8,85h-12z" />
+    <path android:fillColor="#FFF3E0" android:pathData="M204,38l-68,77h4l64,-72zM204,52l-48,63h4l44,-58zM208,38l68,77h-4l-64,-72zM208,52l48,63h-4l-44,-58z" />
+    <path android:fillColor="#ECEFF1" android:pathData="M116,110h194v6h-194z" />
+    <!-- Sông Sài Gòn xanh biếc -->
+    <path android:fillColor="#26A69A" android:pathData="M0,115h320v45h-320z" />
+    <path android:fillColor="#80CBC4" android:pathData="M32,132h84v3h-84zM186,142h92v3h-92z" />
+    <!-- Bãi cỏ và đường dạo bộ Bến Bạch Đằng -->
+    <path android:fillColor="#66BB6A" android:pathData="M0,156h320v44h-320z" />
+    <path android:fillColor="#ECEFF1" android:pathData="M0,156h320v10h-320z" />
 </vector>

@@ -3,17 +3,18 @@
     android:height="120dp"
     android:viewportWidth="320"
     android:viewportHeight="200">
-    <!-- Nền Đà Nẵng: trời xanh biển rộng & Cầu Rồng vàng -->
-    <path android:fillColor="#E1F5FE" android:pathData="M0,0h320v200h-320z" />
-    <path android:fillColor="#B3E5FC" android:pathData="M0,90h320v50h-320z" />
-    <!-- Núi Sơn Trà xa xa -->
-    <path android:fillColor="#81C784" android:pathData="M170,135c35,-42 95,-45 150,0z" />
-    <!-- Sông Hàn / Biển Mỹ Khê -->
-    <path android:fillColor="#0288D1" android:pathData="M0,135h320v65h-320z" />
-    <path android:fillColor="#4FC3F7" android:pathData="M25,160h80v4h-80zM160,175h110v4h-110z" />
-    <!-- Nhịp vòm Cầu Rồng -->
-    <path android:fillColor="#FFB300" android:pathData="M20,132c25,-36 65,-36 90,0h-12c-18,-24 -48,-24 -66,0z" />
-    <path android:fillColor="#FFB300" android:pathData="M110,132c25,-42 75,-42 100,0h-12c-18,-28 -58,-28 -76,0z" />
-    <path android:fillColor="#FFB300" android:pathData="M210,132c20,-28 52,-28 72,0h-12c-13,-16 -35,-16 -48,0z" />
-    <path android:fillColor="#546E7A" android:pathData="M0,131h320v7h-320z" />
+    <!-- Bảo tàng Chứng tích Chiến tranh - Quận 3, TP.HCM -->
+    <path android:fillColor="#E3F2FD" android:pathData="M0,0h320v144h-320z" />
+    <path android:fillColor="#DCEDC8" android:pathData="M0,144h320v56h-320z" />
+    <!-- Khối nhà bảo tàng vàng đất & lam chắn nắng -->
+    <path android:fillColor="#FFB74D" android:pathData="M56,56h208v88h-208z" />
+    <path android:fillColor="#E65100" android:pathData="M48,48h224v10h-224z" />
+    <path android:fillColor="#FFF8E1" android:pathData="M74,70h28v24h-28zM118,70h28v24h-28zM174,70h28v24h-28zM218,70h28v24h-28z" />
+    <path android:fillColor="#5D4037" android:pathData="M136,110h48v34h-48z" />
+    <!-- Hàng cây cổ thụ xanh mát Quận 3 -->
+    <path android:fillColor="#6D4C41" android:pathData="M36,118h8v34h-8zM276,118h8v34h-8z" />
+    <path android:fillColor="#43A047" android:pathData="M40,104m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <path android:fillColor="#388E3C" android:pathData="M280,104m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Lối đi lát gạch -->
+    <path android:fillColor="#BCAAA4" android:pathData="M136,144l-24,56h96l-24,-56z" />
 </vector>

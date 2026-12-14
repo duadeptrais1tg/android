@@ -3,19 +3,22 @@
     android:height="120dp"
     android:viewportWidth="320"
     android:viewportHeight="200">
-    <!-- Nền Hà Nội: chiều thu vàng cam ấm -->
-    <path android:fillColor="#FFF3E0" android:pathData="M0,0h320v200h-320z" />
-    <path android:fillColor="#FFE0B2" android:pathData="M0,120h320v80h-320z" />
-    <!-- Mặt trời chiều Hồ Gươm -->
-    <path android:fillColor="#FFB74D" android:pathData="M245,58m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
-    <!-- Mặt nước Hồ Gươm xanh ngọc -->
-    <path android:fillColor="#80CBC4" android:pathData="M0,142h320v58h-320z" />
-    <path android:fillColor="#4DB6AC" android:pathData="M20,162h110v4h-110zM185,175h105v4h-105z" />
-    <!-- Đảo & Tháp Rùa -->
-    <path android:fillColor="#66BB6A" android:pathData="M95,142c20,-14 110,-14 130,0z" />
-    <path android:fillColor="#D84315" android:pathData="M138,112h44v30h-44z" />
-    <path android:fillColor="#BF360C" android:pathData="M132,112l28,-13l28,13z" />
-    <path android:fillColor="#E64A19" android:pathData="M144,90h32v14h-32z" />
-    <path android:fillColor="#BF360C" android:pathData="M139,90l21,-11l21,11z" />
-    <path android:fillColor="#FFF8E1" android:pathData="M148,120h8v14h-8zM164,120h8v14h-8z" />
+    <!-- Chợ Bến Thành - Quận 1, TP.HCM -->
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFE0B2" android:pathData="M0,148h320v52h-320z" />
+    <!-- Mặt trời nắng ấm Sài Gòn -->
+    <path android:fillColor="#FFD54F" android:pathData="M262,46m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Hai dãy nhà chợ vàng kem & mái ngói đỏ -->
+    <path android:fillColor="#D84315" android:pathData="M24,112l36,-22h200l36,22z" />
+    <path android:fillColor="#FFF3C4" android:pathData="M34,112h252v46h-252z" />
+    <path android:fillColor="#8D6E63" android:pathData="M56,126h22v32h-22zM94,126h22v32h-22zM204,126h22v32h-22zM242,126h22v32h-22z" />
+    <!-- Tháp đồng hồ Cửa Nam biểu tượng -->
+    <path android:fillColor="#BF360C" android:pathData="M118,62l42,-26l42,26z" />
+    <path android:fillColor="#FFE082" android:pathData="M126,62h68v96h-68z" />
+    <!-- Mặt đồng hồ tròn -->
+    <path android:fillColor="#FFFFFF" android:pathData="M160,86m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <path android:fillColor="#2E7D32" android:pathData="M160,86m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M159,77h2v10h-2zM160,85h8v2h-8z" />
+    <!-- Cổng vòm chính -->
+    <path android:fillColor="#5D4037" android:pathData="M142,122a18,18 0,0 1,36 0v36h-36z" />
 </vector>

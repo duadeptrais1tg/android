@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Đặc sản: Ốc hương xào bơ tỏi -->
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M160,110m-84,0a84,48 0,1 1,168 0a84,48 0,1 1,-168 0" />
+    <path android:fillColor="#FFD54F" android:pathData="M160,110m-70,0a70,36 0,1 1,140 0a70,36 0,1 1,-140 0" />
+    <path android:fillColor="#795548" android:pathData="M132,100m-11,0a11,9 0,1 1,22 0a11,9 0,1 1,-22 0M166,96m-11,0a11,9 0,1 1,22 0a11,9 0,1 1,-22 0M150,120m-11,0a11,9 0,1 1,22 0a11,9 0,1 1,-22 0M184,116m-11,0a11,9 0,1 1,22 0a11,9 0,1 1,-22 0" />
+    <path android:fillColor="#FFF9C4" android:pathData="M148,106h10v6h-10zM172,108h10v6h-10z" />
+</vector>

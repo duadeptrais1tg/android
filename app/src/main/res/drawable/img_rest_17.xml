@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Chè Người Hoa Hà Ký - Quận 5 -->
+    <path android:fillColor="#EFEBE9" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#D7CCC8" android:pathData="M160,112m-76,0a76,76 0,1 1,152 0a76,76 0,1 1,-152 0" />
+    <!-- Chén sứ hoa lam đựng chè mè đen & hạnh nhân -->
+    <path android:fillColor="#FFFFFF" android:pathData="M94,106h132c-6,34 -32,52 -66,52s-60,-18 -66,-52z" />
+    <path android:fillColor="#1E88E5" android:pathData="M98,122h124v5h-124z" />
+    <path android:fillColor="#ECEFF1" android:pathData="M94,106a66,20 0,1 0,132 0a66,20 0,1 0,-132 0" />
+    <path android:fillColor="#37474F" android:pathData="M104,106a56,15 0,1 0,112 0a56,15 0,1 0,-112 0" />
+    <!-- Đậu hũ hạnh nhân trắng & kỷ tử đỏ -->
+    <path android:fillColor="#FFF8E1" android:pathData="M138,101h16v10h-16zM160,104h16v10h-16z" />
+    <path android:fillColor="#E53935" android:pathData="M155,99m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

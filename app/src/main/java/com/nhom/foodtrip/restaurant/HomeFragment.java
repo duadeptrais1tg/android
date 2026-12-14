@@ -41,15 +41,15 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * (Phần B) Tab Trang chủ – Danh sách quán ăn.
+ * (Phần B) Tab Trang chủ – Danh sách quán ăn ngon bổ rẻ tại TP.HCM.
  * Kiến thức Android thể hiện trong màn hình này:
  *  - TextWatcher lọc trực tiếp khi người dùng gõ từ khóa.
- *  - Spinner chọn khu vực & Spinner chọn tiêu chí sắp xếp.
+ *  - Spinner chọn Khu vực (Quận), Spinner chọn Khoảng giá & Spinner chọn tiêu chí Sắp xếp.
+ *  - Nút mở hộp thoại "Vòng quay ẩm thực" (Custom View + ValueAnimator) quay ngẫu nhiên quán ăn theo quận & giá.
  *  - Material 3 ChipGroup chọn loại món ăn.
  *  - RecyclerView chuyển đổi linh hoạt giữa LinearLayoutManager (List) và GridLayoutManager (Grid 2 cột),
  *    lưu lựa chọn vào SharedPreferences.
  *  - Phân quyền Admin ẩn/hiện FloatingActionButton "Thêm quán".
- *  - Tự động làm mới dữ liệu trong onResume() và onHiddenChanged().
  */
 public class HomeFragment extends Fragment {
 
@@ -68,7 +68,9 @@ public class HomeFragment extends Fragment {
 
     private TextInputEditText edtSearch;
     private Spinner spinnerArea;
+    private Spinner spinnerPrice;
     private Spinner spinnerSort;
+    private MaterialButton btnFoodWheel;
     private ImageButton btnToggleLayout;
     private ChipGroup chipGroupCategory;
     private TextView tvResultCount;
@@ -84,6 +86,7 @@ public class HomeFragment extends Fragment {
     private String currentKeyword = "";
     private String selectedArea = "";      // Rỗng = Tất cả khu vực
     private String selectedCategory = "";  // Rỗng = Tất cả loại món
+    private int selectedPriceBracket = PriceRangeUtils.BRACKET_ALL;
     private int selectedSortPos = SORT_POS_NEWEST;
     private boolean isGridMode = false;
     private boolean isUpdatingFilters = false;
@@ -109,7 +112,9 @@ public class HomeFragment extends Fragment {
         setupRecyclerView();
         setupSearchInput();
         setupAreaSpinner();
+        setupPriceSpinner();
         setupSortSpinner();
+        setupFoodWheelButton();
         setupToggleLayoutButton();
         setupAdminFab();
 
@@ -141,7 +146,9 @@ public class HomeFragment extends Fragment {
     private void bindViews(View view) {
         edtSearch = view.findViewById(R.id.edt_rest_search);
         spinnerArea = view.findViewById(R.id.spinner_rest_area);
+        spinnerPrice = view.findViewById(R.id.spinner_rest_price);
         spinnerSort = view.findViewById(R.id.spinner_rest_sort);
+        btnFoodWheel = view.findViewById(R.id.btn_rest_food_wheel);
         btnToggleLayout = view.findViewById(R.id.btn_rest_toggle_layout);
         chipGroupCategory = view.findViewById(R.id.chip_group_rest_category);
         tvResultCount = view.findViewById(R.id.tv_rest_result_count);
@@ -186,6 +193,15 @@ public class HomeFragment extends Fragment {
         });
     }
 
+    private void setupFoodWheelButton() {
+        btnFoodWheel.setOnClickListener(v -> FoodWheelDialog.show(
+                requireContext(),
+                restaurantDao,
+                selectedArea,
+                selectedPriceBracket,
+                selectedCategory));
+    }
+
     private void setupSearchInput() {
         edtSearch.addTextChangedListener(new TextWatcher() {
             @Override
@@ -219,6 +235,28 @@ public class HomeFragment extends Fragment {
                 if (isUpdatingFilters) return;
                 // Vị trí 0 luôn là "Tất cả khu vực"
                 selectedArea = (position <= 0) ? "" : areaOptions.get(position);
+                loadRestaurants();
+            }
+
+            @Override
+            public void onNothingSelected(AdapterView<?> parent) {
+            }
+        });
+    }
+
+    private void setupPriceSpinner() {
+        ArrayAdapter<String> priceAdapter = new ArrayAdapter<>(
+                requireContext(),
+                android.R.layout.simple_spinner_item,
+                PriceRangeUtils.getBracketLabels(requireContext()));
+        priceAdapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        spinnerPrice.setAdapter(priceAdapter);
+
+        spinnerPrice.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
+            @Override
+            public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
+                if (isUpdatingFilters) return;
+                selectedPriceBracket = position;
                 loadRestaurants();
             }
 
@@ -290,6 +328,7 @@ public class HomeFragment extends Fragment {
             selectedArea = "";
         }
         spinnerArea.setSelection(areaIdx, false);
+        spinnerPrice.setSelection(selectedPriceBracket, false);
 
         // 2. Làm mới các Chip loại món trong ChipGroup
         rebuildCategoryChips(restaurantDao.getCategories());
@@ -335,16 +374,18 @@ public class HomeFragment extends Fragment {
         });
     }
 
-    /** Đặt lại toàn bộ từ khóa, khu vực và loại món về mặc định. */
+    /** Đặt lại toàn bộ từ khóa, khu vực, khoảng giá và loại món về mặc định. */
     private void resetAllFilters() {
         isUpdatingFilters = true;
         currentKeyword = "";
         selectedArea = "";
         selectedCategory = "";
+        selectedPriceBracket = PriceRangeUtils.BRACKET_ALL;
         if (edtSearch.getText() != null) {
             edtSearch.setText("");
         }
         spinnerArea.setSelection(0, false);
+        spinnerPrice.setSelection(0, false);
         if (chipGroupCategory.getChildCount() > 0) {
             View firstChip = chipGroupCategory.getChildAt(0);
             if (firstChip instanceof Chip) {
@@ -356,19 +397,27 @@ public class HomeFragment extends Fragment {
     }
 
     /**
-     * Truy vấn danh sách quán từ RestaurantDao.search(...), kết hợp sắp xếp theo điểm sao
-     * hoặc số lượng đánh giá qua ReviewDao (phần C), rồi cập nhật RecyclerView & trạng thái rỗng.
+     * Truy vấn danh sách quán từ RestaurantDao.search(...), lọc theo khoảng giá đã chọn,
+     * kết hợp sắp xếp theo điểm sao hoặc số lượng đánh giá qua ReviewDao (phần C), rồi cập nhật RecyclerView.
      */
     private void loadRestaurants() {
         String sqlSort = (selectedSortPos == SORT_POS_NAME)
                 ? Constants.SORT_NAME
                 : Constants.SORT_NEWEST;
 
-        List<Restaurant> results = restaurantDao.search(
+        List<Restaurant> queried = restaurantDao.search(
                 currentKeyword,
                 selectedArea,
                 selectedCategory,
                 sqlSort);
+
+        // Lọc theo khung giá (Tất cả / Dưới 40k / 40k - 80k / Trên 80k)
+        List<Restaurant> results = new ArrayList<>(queried.size());
+        for (Restaurant r : queried) {
+            if (PriceRangeUtils.matches(r.getPriceRange(), selectedPriceBracket)) {
+                results.add(r);
+            }
+        }
 
         // Nếu người dùng chọn sắp xếp theo Điểm cao nhất hoặc Nhiều đánh giá nhất -> gọi ReviewDao của C
         if (selectedSortPos == SORT_POS_RATING || selectedSortPos == SORT_POS_REVIEWS) {

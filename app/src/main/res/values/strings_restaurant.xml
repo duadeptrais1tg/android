@@ -2,10 +2,16 @@
 <!-- Chuỗi giao diện phần B (Quán ăn & Điểm đến). Bắt buộc dùng prefix: rest_ -->
 <resources>
     <!-- ===== Trang chủ (HomeFragment) ===== -->
-    <string name="rest_home_title">FoodTrip – Quán ngon</string>
-    <string name="rest_search_hint">Tìm tên quán, món ăn, địa chỉ…</string>
+    <string name="rest_home_title">FoodTrip – Quán ngon TP.HCM</string>
+    <string name="rest_search_hint">Tìm tên quán, món ăn, đường, quận…</string>
     <string name="rest_all_areas">Tất cả khu vực</string>
     <string name="rest_all_categories">Tất cả</string>
+
+    <!-- Bộ lọc khoảng giá -->
+    <string name="rest_price_all">Tất cả mức giá</string>
+    <string name="rest_price_under_40k">Dưới 40.000đ</string>
+    <string name="rest_price_40k_to_80k">40.000đ – 80.000đ</string>
+    <string name="rest_price_over_80k">Trên 80.000đ</string>
 
     <string name="rest_sort_newest">Mới nhất</string>
     <string name="rest_sort_rating">Điểm cao nhất</string>
@@ -20,11 +26,27 @@
     <string name="rest_fav_removed">Đã bỏ khỏi danh sách yêu thích</string>
     <string name="rest_rating_format">%1$.1f (%2$d)</string>
     <string name="rest_area_category_format">%1$s • %2$s</string>
-    <string name="rest_result_count">%1$d quán ăn</string>
+    <string name="rest_result_count">%1$d quán ăn phù hợp</string>
 
     <string name="rest_empty_title">Không tìm thấy quán ăn phù hợp</string>
-    <string name="rest_empty_subtitle">Hãy thử đổi từ khóa hoặc chọn khu vực / loại món khác</string>
+    <string name="rest_empty_subtitle">Hãy thử đổi từ khóa, khu vực, mức giá hoặc loại món khác</string>
     <string name="rest_clear_filters">Xóa bộ lọc</string>
+
+    <!-- ===== Vòng quay ẩm thực (FoodWheelDialog & FoodWheelView) ===== -->
+    <string name="rest_wheel_btn">Vòng quay</string>
+    <string name="rest_wheel_title">Vòng quay ẩm thực TP.HCM</string>
+    <string name="rest_wheel_subtitle">Chọn khu vực, khoảng giá &amp; loại món để chốt nhanh quán ngon!</string>
+    <string name="rest_wheel_all_categories">Tất cả loại món</string>
+    <string name="rest_wheel_candidates_count">Có %1$d quán trên vòng quay</string>
+    <string name="rest_wheel_candidates_sampled">Chọn ngẫu nhiên %1$d/%2$d quán phù hợp</string>
+    <string name="rest_wheel_empty">Không có quán khớp bộ lọc để quay</string>
+    <string name="rest_wheel_center_label">QUAY</string>
+    <string name="rest_wheel_spin">Quay ngay!</string>
+    <string name="rest_wheel_spinning">Đang quay…</string>
+    <string name="rest_wheel_spin_again">Quay lại lần nữa</string>
+    <string name="rest_wheel_result_badge">Gợi ý hôm nay cho bạn</string>
+    <string name="rest_wheel_view_detail">Xem chi tiết quán</string>
+    <string name="rest_wheel_close">Đóng</string>
 
     <!-- ===== Chi tiết quán (RestaurantDetailActivity) ===== -->
     <string name="rest_detail_title">Chi tiết quán ăn</string>
@@ -97,8 +119,8 @@
     <string name="rest_save_failed">Không thể lưu dữ liệu vào CSDL</string>
 
     <!-- ===== Điểm đến & Đặc sản (DestinationFragment & DestinationDetailActivity) ===== -->
-    <string name="rest_dest_explore_title">Khám phá điểm đến</string>
-    <string name="rest_dest_explore_subtitle">Hành trình ẩm thực đặc sắc khắp mọi miền</string>
+    <string name="rest_dest_explore_title">Điểm tham quan TP.HCM</string>
+    <string name="rest_dest_explore_subtitle">Khám phá chợ, phố đi bộ, bảo tàng, công viên &amp; thiên đường ẩm thực Sài Gòn</string>
     <string name="rest_dest_stats_format">%1$d đặc sản • %2$d quán ăn</string>
     <string name="rest_dest_empty">Chưa có điểm đến du lịch nào</string>
 
