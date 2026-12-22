@@ -48,11 +48,29 @@ public class TourReminderReceiver extends BroadcastReceiver {
             return;
         }
 
-        // 3. Điểm dừng có thể đã bị xóa trước khi báo thức nổ
-        TourStop stop = new TourDao(context).getStopById(stopId);
-        if (stop == null) return;
-
-        Restaurant restaurant = new RestaurantDao(context).getById(stop.getRestaurantId());
+        // 3. Điểm dừng có thể đã bị xóa trước khi báo thức nổ. Đặc biệt: chức năng "Xóa dữ liệu & đặt lại"
+        //    (Cài đặt của A) xóa CSDL nhưng KHÔNG hủy báo thức AlarmManager -> báo thức "mồ côi" vẫn nổ.
+        //    Khi đó điểm dừng/chuyến đi không còn trong CSDL -> thoát êm: không crash, không hiện thông báo.
+        TourStop stop;
+        Restaurant restaurant;
+        try {
+            TourDao tourDao = new TourDao(context);
+            stop = tourDao.getStopById(stopId);
+            if (stop == null) {
+                Log.d(TAG, "Bỏ qua: điểm dừng " + stopId + " không còn trong CSDL");
+                return;
+            }
+            // Chuyến đi chứa điểm dừng cũng phải còn tồn tại (tránh mở màn hình chi tiết của chuyến đã mất)
+            if (tourDao.getById(stop.getTourId()) == null) {
+                Log.d(TAG, "Bỏ qua: chuyến đi " + stop.getTourId() + " không còn trong CSDL");
+                return;
+            }
+            restaurant = new RestaurantDao(context).getById(stop.getRestaurantId());
+        } catch (RuntimeException e) {
+            // CSDL đang bị xóa/tạo lại giữa chừng... -> không để receiver làm app crash
+            Log.w(TAG, "Không đọc được CSDL, bỏ qua báo thức", e);
+            return;
+        }
         String restaurantName = restaurant != null ? restaurant.getName()
                 : context.getString(R.string.tour_unknown_restaurant);
 
