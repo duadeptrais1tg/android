@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Phố đi bộ Nguyễn Huệ - Quận 1, TP.HCM -->
+    <path android:fillColor="#1A237E" android:pathData="M0,0h320v138h-320z" />
+    <path android:fillColor="#283593" android:pathData="M0,86h320v52h-320z" />
+    <!-- Chung cư cà phê 42 Nguyễn Huệ & cao ốc lung linh -->
+    <path android:fillColor="#3949AB" android:pathData="M24,42h56v96h-56zM236,34h60v104h-60z" />
+    <path android:fillColor="#FFD54F" android:pathData="M34,54h14v12h-14zM56,54h14v12h-14zM34,74h14v12h-14zM56,74h14v12h-14zM34,94h14v12h-14zM56,94h14v12h-14z" />
+    <path android:fillColor="#80DEEA" android:pathData="M248,48h16v10h-16zM270,48h16v10h-16zM248,68h16v10h-16zM270,68h16v10h-16zM248,88h16v10h-16z" />
+    <!-- Tòa nhà UBND Thành phố ở trung tâm -->
+    <path android:fillColor="#FFE082" android:pathData="M100,82h120v56h-120z" />
+    <path android:fillColor="#FFB300" android:pathData="M144,54h32v30h-32z" />
+    <path android:fillColor="#D84315" android:pathData="M140,54l20,-18l20,18z" />
+    <!-- Mặt lát đá granite quảng trường & đài nhạc nước -->
+    <path android:fillColor="#CFD8DC" android:pathData="M0,138h320v62h-320z" />
+    <path android:fillColor="#B0BEC5" android:pathData="M110,138l-46,62h192l-46,-62z" />
+    <path android:fillColor="#4FC3F7" android:pathData="M138,154c4,-22 10,-22 14,0zM153,148c4,-28 10,-28 14,0zM168,154c4,-22 10,-22 14,0z" />
+</vector>

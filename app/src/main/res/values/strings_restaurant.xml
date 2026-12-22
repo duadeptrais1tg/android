@@ -1,5 +1,136 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Chuỗi phần B (Quán ăn & điểm đến). Prefix: rest_ -->
+<!-- Chuỗi giao diện phần B (Quán ăn & Điểm đến). Bắt buộc dùng prefix: rest_ -->
 <resources>
-    <string name="rest_placeholder">Phần B</string>
+    <!-- ===== Trang chủ (HomeFragment) ===== -->
+    <string name="rest_home_title">FoodTrip – Quán ngon TP.HCM</string>
+    <string name="rest_search_hint">Tìm tên quán, món ăn, đường, quận…</string>
+    <string name="rest_all_areas">Tất cả khu vực</string>
+    <string name="rest_all_categories">Tất cả</string>
+
+    <!-- Bộ lọc khoảng giá -->
+    <string name="rest_price_all">Tất cả mức giá</string>
+    <string name="rest_price_under_40k">Dưới 40.000đ</string>
+    <string name="rest_price_40k_to_80k">40.000đ – 80.000đ</string>
+    <string name="rest_price_over_80k">Trên 80.000đ</string>
+
+    <string name="rest_sort_newest">Mới nhất</string>
+    <string name="rest_sort_rating">Điểm cao nhất</string>
+    <string name="rest_sort_reviews">Nhiều đánh giá</string>
+    <string name="rest_sort_name">Tên A – Z</string>
+
+    <string name="rest_toggle_layout_desc">Đổi chế độ xem danh sách / lưới</string>
+    <string name="rest_fab_add">Thêm quán</string>
+    <string name="rest_fav_desc">Yêu thích</string>
+    <string name="rest_fav_login_required">Vui lòng đăng nhập để lưu quán yêu thích</string>
+    <string name="rest_fav_added">Đã thêm vào danh sách yêu thích</string>
+    <string name="rest_fav_removed">Đã bỏ khỏi danh sách yêu thích</string>
+    <string name="rest_rating_format">%1$.1f (%2$d)</string>
+    <string name="rest_area_category_format">%1$s • %2$s</string>
+    <string name="rest_result_count">%1$d quán ăn phù hợp</string>
+
+    <string name="rest_empty_title">Không tìm thấy quán ăn phù hợp</string>
+    <string name="rest_empty_subtitle">Hãy thử đổi từ khóa, khu vực, mức giá hoặc loại món khác</string>
+    <string name="rest_clear_filters">Xóa bộ lọc</string>
+
+    <!-- ===== Vòng quay ẩm thực (FoodWheelDialog & FoodWheelView) ===== -->
+    <string name="rest_wheel_btn">Vòng quay</string>
+    <string name="rest_wheel_title">Vòng quay ẩm thực TP.HCM</string>
+    <string name="rest_wheel_subtitle">Chọn khu vực, khoảng giá &amp; loại món để chốt nhanh quán ngon!</string>
+    <string name="rest_wheel_all_categories">Tất cả loại món</string>
+    <string name="rest_wheel_candidates_count">Có %1$d quán trên vòng quay</string>
+    <string name="rest_wheel_candidates_sampled">Chọn ngẫu nhiên %1$d/%2$d quán phù hợp</string>
+    <string name="rest_wheel_empty">Không có quán khớp bộ lọc để quay</string>
+    <string name="rest_wheel_center_label">QUAY</string>
+    <string name="rest_wheel_spin">Quay ngay!</string>
+    <string name="rest_wheel_spinning">Đang quay…</string>
+    <string name="rest_wheel_spin_again">Quay lại lần nữa</string>
+    <string name="rest_wheel_result_badge">Gợi ý hôm nay cho bạn</string>
+    <string name="rest_wheel_view_detail">Xem chi tiết quán</string>
+    <string name="rest_wheel_close">Đóng</string>
+
+    <!-- ===== Chi tiết quán (RestaurantDetailActivity) ===== -->
+    <string name="rest_detail_title">Chi tiết quán ăn</string>
+    <string name="rest_not_found">Không tìm thấy thông tin quán ăn</string>
+    <string name="rest_detail_rating_summary">%1$.1f (%2$d đánh giá)</string>
+    <string name="rest_detail_no_reviews">Chưa có đánh giá</string>
+    <string name="rest_detail_info_section">Thông tin quán</string>
+    <string name="rest_detail_desc_section">Giới thiệu</string>
+    <string name="rest_detail_reviews_section">Đánh giá từ thực khách</string>
+    <string name="rest_detail_no_info">Đang cập nhật</string>
+
+    <!-- Nút hành động & Intent ngầm định -->
+    <string name="rest_action_call">Gọi điện</string>
+    <string name="rest_action_directions">Chỉ đường</string>
+    <string name="rest_action_share">Chia sẻ</string>
+    <string name="rest_action_favorite">Yêu thích</string>
+    <string name="rest_action_favorited">Đã thích</string>
+    <string name="rest_action_write_review">Viết đánh giá</string>
+    <string name="rest_action_add_tour">Thêm vào lịch trình</string>
+
+    <string name="rest_no_phone">Quán chưa cập nhật số điện thoại</string>
+    <string name="rest_no_dialer_app">Thiết bị không hỗ trợ ứng dụng gọi điện</string>
+    <string name="rest_no_location">Quán chưa có tọa độ hoặc địa chỉ để chỉ đường</string>
+    <string name="rest_no_map_app">Không tìm thấy ứng dụng bản đồ hoặc trình duyệt</string>
+    <string name="rest_share_chooser_title">Chia sẻ quán ăn qua</string>
+    <string name="rest_share_subject">Gợi ý quán ngon trên FoodTrip: %1$s</string>
+    <string name="rest_share_template">🍜 %1$s (%2$s)\n📍 Địa chỉ: %3$s\n💰 Khoảng giá: %4$s\n📞 SĐT: %5$s\n— Chia sẻ từ ứng dụng FoodTrip</string>
+
+    <!-- Options Menu Admin (Sửa / Xóa) -->
+    <string name="rest_menu_edit">Sửa quán</string>
+    <string name="rest_menu_delete">Xóa quán</string>
+    <string name="rest_delete_confirm_title">Xóa quán ăn?</string>
+    <string name="rest_delete_confirm_msg">Bạn có chắc chắn muốn xóa \"%1$s\"? Mọi đánh giá thuộc quán này cũng sẽ bị xóa.</string>
+    <string name="rest_deleted_toast">Đã xóa quán ăn</string>
+
+    <!-- ===== Thêm / Sửa quán (AddEditRestaurantActivity) ===== -->
+    <string name="rest_add_title">Thêm quán ăn mới</string>
+    <string name="rest_edit_title">Chỉnh sửa quán ăn</string>
+    <string name="rest_admin_only_error">Chỉ quản trị viên mới có quyền thực hiện chức năng này</string>
+
+    <string name="rest_form_pick_image">Chọn ảnh từ thư viện</string>
+    <string name="rest_form_remove_image">Gỡ ảnh</string>
+    <string name="rest_form_image_copy_error">Không thể sao chép ảnh đã chọn</string>
+
+    <string name="rest_form_name_hint">Tên quán ăn *</string>
+    <string name="rest_form_address_hint">Địa chỉ chi tiết *</string>
+    <string name="rest_form_area_hint">Khu vực / Thành phố *</string>
+    <string name="rest_form_category_hint">Loại món (Phở, Bún, Hải sản…) *</string>
+    <string name="rest_form_phone_hint">Số điện thoại liên hệ</string>
+    <string name="rest_form_price_hint">Khoảng giá (VD: 35.000đ - 70.000đ)</string>
+    <string name="rest_form_lat_hint">Vĩ độ (Latitude)</string>
+    <string name="rest_form_lng_hint">Kinh độ (Longitude)</string>
+    <string name="rest_form_destination_label">Điểm đến du lịch liên kết</string>
+    <string name="rest_form_no_destination">Không thuộc điểm đến nào</string>
+    <string name="rest_form_desc_hint">Mô tả giới thiệu quán &amp; món đặc trưng</string>
+    <string name="rest_form_save_btn">Lưu thông tin quán</string>
+
+    <!-- Thông báo validate form -->
+    <string name="rest_err_name_required">Vui lòng nhập tên quán ăn</string>
+    <string name="rest_err_address_required">Vui lòng nhập địa chỉ quán</string>
+    <string name="rest_err_area_required">Vui lòng chọn hoặc nhập khu vực</string>
+    <string name="rest_err_category_required">Vui lòng chọn hoặc nhập loại món</string>
+    <string name="rest_err_phone_invalid">Số điện thoại không hợp lệ (8–15 chữ số)</string>
+    <string name="rest_err_lat_invalid">Vĩ độ phải là số từ -90 đến 90</string>
+    <string name="rest_err_lng_invalid">Kinh độ phải là số từ -180 đến 180</string>
+    <string name="rest_err_coord_pair">Vui lòng nhập đủ cả vĩ độ và kinh độ</string>
+
+    <string name="rest_add_success">Đã thêm quán ăn mới thành công</string>
+    <string name="rest_edit_success">Đã cập nhật thông tin quán ăn</string>
+    <string name="rest_save_failed">Không thể lưu dữ liệu vào CSDL</string>
+
+    <!-- ===== Điểm đến & Đặc sản (DestinationFragment & DestinationDetailActivity) ===== -->
+    <string name="rest_dest_explore_title">Điểm tham quan TP.HCM</string>
+    <string name="rest_dest_explore_subtitle">Khám phá chợ, phố đi bộ, bảo tàng, công viên &amp; thiên đường ẩm thực Sài Gòn</string>
+    <string name="rest_dest_stats_format">%1$d đặc sản • %2$d quán ăn</string>
+    <string name="rest_dest_empty">Chưa có điểm đến du lịch nào</string>
+
+    <string name="rest_dest_detail_title">Chi tiết điểm đến</string>
+    <string name="rest_dest_not_found">Không tìm thấy thông tin điểm đến</string>
+    <string name="rest_dest_dishes_section">Món đặc sản nên thử</string>
+    <string name="rest_dest_dishes_hint">Chạm vào từng món để xem mô tả chi tiết</string>
+    <string name="rest_dest_dishes_empty">Chưa có món đặc sản nào cho điểm đến này</string>
+    <string name="rest_dest_restaurants_section">Quán ngon nổi bật tại %1$s</string>
+    <string name="rest_dest_restaurants_empty">Chưa có quán ăn nào gắn với điểm đến này</string>
+    <string name="rest_dest_dish_price_format">Giá tham khảo: %1$s</string>
+    <string name="rest_dest_dish_close">Đóng</string>
 </resources>
