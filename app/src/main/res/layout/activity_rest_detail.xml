@@ -267,34 +267,16 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- 5. Hai nút tích hợp với phần C: Viết đánh giá & Thêm vào lịch trình -->
-            <LinearLayout
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_detail_add_tour"
+                style="@style/Widget.Material3.Button.TonalButton"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="14dp"
-                android:orientation="horizontal">
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_detail_write_review"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/rest_action_write_review"
-                    app:icon="@drawable/ic_rest_rate_review"
-                    app:iconGravity="textStart" />
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_detail_add_tour"
-                    style="@style/Widget.Material3.Button.TonalButton"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="10dp"
-                    android:layout_weight="1"
-                    android:text="@string/rest_action_add_tour"
-                    app:icon="@drawable/ic_rest_add_tour"
-                    app:iconGravity="textStart" />
-            </LinearLayout>
+                android:text="@string/rest_action_add_tour"
+                app:icon="@drawable/ic_rest_add_tour"
+                app:iconGravity="textStart" />
 
             <!-- 6. Khu vực nhúng ReviewListFragment.newInstance(restaurantId) của phần C -->
             <TextView
