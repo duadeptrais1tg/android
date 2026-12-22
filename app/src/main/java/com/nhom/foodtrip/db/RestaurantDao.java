@@ -8,9 +8,11 @@ import android.database.sqlite.SQLiteDatabase;
 import com.nhom.foodtrip.model.Restaurant;
 import com.nhom.foodtrip.util.Constants;
 
+import java.text.Normalizer;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 
 /**
@@ -92,6 +94,8 @@ public class RestaurantDao {
      * - Mọi giá trị người dùng nhập đều truyền qua mảng tham số "?" (selectionArgs)
      *   để chống tấn công SQL Injection.
      * - Tham số null hoặc chuỗi rỗng sẽ được bỏ qua điều kiện lọc đó.
+     * - Từ khóa được so khớp KHÔNG phân biệt dấu và hoa/thường ("vit" tìm ra "Vịt",
+     *   "quan 5" tìm ra "Quận 5") trên tên quán, loại món, mô tả, địa chỉ và khu vực.
      * - sortBy: Constants.SORT_NAME (tên A-Z) hoặc Constants.SORT_NEWEST (mới nhất).
      */
     public List<Restaurant> search(String keyword, String area, String category, String sortBy) {
@@ -99,21 +103,11 @@ public class RestaurantDao {
         StringBuilder where = new StringBuilder();
         List<String> args = new ArrayList<>();
 
-        // 1. Lọc theo từ khóa (tên quán, loại món, mô tả hoặc địa chỉ)
-        if (keyword != null && !keyword.trim().isEmpty()) {
-            String likeArg = "%" + keyword.trim() + "%";
-            where.append("(")
-                    .append(COL_NAME).append(" LIKE ? OR ")
-                    .append(COL_CATEGORY).append(" LIKE ? OR ")
-                    .append(COL_DESCRIPTION).append(" LIKE ? OR ")
-                    .append(COL_ADDRESS).append(" LIKE ?)");
-            args.add(likeArg);
-            args.add(likeArg);
-            args.add(likeArg);
-            args.add(likeArg);
-        }
+        String normalizedKeyword = (keyword != null && !keyword.trim().isEmpty())
+                ? removeAccents(keyword.trim())
+                : null;
 
-        // 2. Lọc theo khu vực (Spinner)
+        // 1. Lọc theo khu vực (Spinner)
         if (area != null && !area.trim().isEmpty()) {
             if (where.length() > 0) {
                 where.append(" AND ");
@@ -122,7 +116,7 @@ public class RestaurantDao {
             args.add(area.trim());
         }
 
-        // 3. Lọc theo loại món ăn (ChipGroup)
+        // 2. Lọc theo loại món ăn (ChipGroup)
         if (category != null && !category.trim().isEmpty()) {
             if (where.length() > 0) {
                 where.append(" AND ");
@@ -131,7 +125,7 @@ public class RestaurantDao {
             args.add(category.trim());
         }
 
-        // 4. Sắp xếp kết quả trên tầng SQLite
+        // 3. Sắp xếp kết quả trên tầng SQLite
         String orderBy;
         if (Constants.SORT_NAME.equals(sortBy)) {
             orderBy = COL_NAME + " COLLATE NOCASE ASC";
@@ -146,10 +140,32 @@ public class RestaurantDao {
         SQLiteDatabase db = helper.getReadableDatabase();
         try (Cursor c = db.query(TABLE, null, selection, selectionArgs, null, null, orderBy)) {
             while (c.moveToNext()) {
-                list.add(fromCursor(c));
+                Restaurant r = fromCursor(c);
+                if (normalizedKeyword == null || matchesKeyword(r, normalizedKeyword)) {
+                    list.add(r);
+                }
             }
         }
         return list;
+    }
+
+    private static boolean matchesKeyword(Restaurant r, String normalizedKeyword) {
+        String haystack = removeAccents(r.getName()) + " "
+                + removeAccents(r.getCategory()) + " "
+                + removeAccents(r.getDescription()) + " "
+                + removeAccents(r.getAddress()) + " "
+                + removeAccents(r.getArea());
+        return haystack.contains(normalizedKeyword);
+    }
+
+    static String removeAccents(String text) {
+        if (text == null) return "";
+        String decomposed = Normalizer.normalize(text, Normalizer.Form.NFD);
+        return decomposed.replaceAll("\\p{M}+", "")
+                .replace('đ', 'd')
+                .replace('Đ', 'D')
+                .toLowerCase(Locale.ROOT)
+                .replaceAll("\\s+", " ");
     }
 
     /** Lấy danh sách các khu vực không trùng lặp để đổ vào Spinner. */
