@@ -1,5 +1,6 @@
 package com.nhom.foodtrip.auth;
 
+import android.annotation.SuppressLint;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -42,7 +43,13 @@ public class FavoriteAdapter extends RecyclerView.Adapter<FavoriteAdapter.ViewHo
         this.listener = listener;
     }
 
-    /** Thay toàn bộ danh sách (khi nạp lại từ CSDL). */
+    /**
+     * Thay toàn bộ danh sách (khi nạp lại từ CSDL trong onResume).
+     * Dùng notifyDataSetChanged vì CẢ danh sách có thể đã đổi (thêm/bớt/sửa ở màn khác);
+     * danh sách yêu thích rất ngắn nên chi phí vẽ lại không đáng kể.
+     * Các thay đổi từng dòng (vuốt xóa / hoàn tác) thì dùng notifyItemRemoved/Inserted.
+     */
+    @SuppressLint("NotifyDataSetChanged")
     public void submit(List<Restaurant> data) {
         items.clear();
         items.addAll(data);
