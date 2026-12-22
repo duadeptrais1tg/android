@@ -6,7 +6,6 @@
     <string name="review_count_format">%1$d đánh giá</string>
     <string name="review_avg_format">%1$.1f</string>
     <string name="review_filter_all">Tất cả</string>
-    <string name="review_filter_star">%1$d★</string>
     <string name="review_filter_star_1">1★</string>
     <string name="review_filter_star_2">2★</string>
     <string name="review_filter_star_3">3★</string>
@@ -54,7 +53,6 @@
     <string name="tour_create_name_hint">Tên chuyến đi</string>
     <string name="tour_create_name_error">Vui lòng nhập tên chuyến</string>
     <string name="tour_create_date_label">Ngày đi: %1$s</string>
-    <string name="tour_create_pick_date">Chọn ngày</string>
     <string name="tour_created">Đã tạo chuyến đi</string>
     <string name="tour_login_required">Vui lòng đăng nhập để dùng lịch trình</string>
     <string name="tour_item_stops">%1$d điểm dừng</string>
@@ -62,7 +60,6 @@
     <string name="tour_undo">Hoàn tác</string>
 
     <!-- Chi tiết chuyến -->
-    <string name="tour_detail_title">Chi tiết chuyến đi</string>
     <string name="tour_detail_not_found">Không tìm thấy chuyến đi</string>
     <string name="tour_detail_date">Ngày đi: %1$s</string>
     <string name="tour_detail_stops_empty">Chưa có điểm dừng nào.\nHãy thêm quán vào chuyến đi!</string>
@@ -83,7 +80,6 @@
     <string name="tour_add_stop_restaurant">Quán ăn</string>
     <string name="tour_add_stop_tour">Chuyến đi</string>
     <string name="tour_add_stop_time_label">Giờ ghé: %1$s</string>
-    <string name="tour_add_stop_pick_time">Chọn giờ ghé</string>
     <string name="tour_add_stop_time_not_set">chưa chọn</string>
     <string name="tour_add_stop_time_error">Vui lòng chọn giờ ghé</string>
     <string name="tour_add_stop_note_hint">Ghi chú (không bắt buộc)</string>
