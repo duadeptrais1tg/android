@@ -55,7 +55,10 @@
     <string name="tour_create_date_label">Ngày đi: %1$s</string>
     <string name="tour_created">Đã tạo chuyến đi</string>
     <string name="tour_login_required">Vui lòng đăng nhập để dùng lịch trình</string>
-    <string name="tour_item_stops">%1$d điểm dừng</string>
+    <!-- Tiếng Việt chỉ có dạng số nhiều "other"; dùng plurals để Lint (PluralsCandidate) không cảnh báo -->
+    <plurals name="tour_item_stops">
+        <item quantity="other">%1$d điểm dừng</item>
+    </plurals>
     <string name="tour_deleted">Đã xóa chuyến đi</string>
     <string name="tour_undo">Hoàn tác</string>
 

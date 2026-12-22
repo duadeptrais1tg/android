@@ -75,7 +75,8 @@ public class TourAdapter extends RecyclerView.Adapter<TourAdapter.TourHolder> {
         h.tvName.setText(t.getName());
         h.tvDate.setText(dateFormat.format(new Date(t.getTourDate())));
         int stops = tourDao.countStops(t.getId());
-        h.tvStops.setText(h.itemView.getContext().getString(R.string.tour_item_stops, stops));
+        h.tvStops.setText(h.itemView.getContext().getResources()
+                .getQuantityString(R.plurals.tour_item_stops, stops, stops));
         h.itemView.setOnClickListener(v -> listener.onTourClick(t));
     }
 
