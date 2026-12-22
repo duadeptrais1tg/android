@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bún Num Bò Chóc Tư Xê -->
+    <path android:fillColor="#FFFDE7" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFF59D" android:pathData="M160,106m-76,0a76,76 0,1 1,152 0a76,76 0,1 1,-152 0" />
+    <!-- Tô bún nước lèo nghệ vàng óng -->
+    <path android:fillColor="#6D4C41" android:pathData="M88,108h144c-6,36 -36,56 -72,56s-66,-20 -72,-56z" />
+    <path android:fillColor="#FFF9C4" android:pathData="M88,108a72,22 0,1 0,144 0a72,22 0,1 0,-144 0" />
+    <path android:fillColor="#FBC02D" android:pathData="M102,108a58,16 0,1 0,116 0a58,16 0,1 0,-116 0" />
+    <!-- Cá lóc đồng & đậu đũa, bông điên điển -->
+    <path android:fillColor="#FFE0B2" android:pathData="M126,102h28v10h-28z" />
+    <path android:fillColor="#2E7D32" android:pathData="M162,100h28v5h-28zM156,109h26v5h-26z" />
+    <path android:fillColor="#FF8F00" android:pathData="M144,113m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bún chả Hà Nội -->
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h320v200h-320z" />
+    <!-- Mẹt tre -->
+    <path android:fillColor="#D7CCC8" android:pathData="M160,104m-78,0a78,78 0,1 1,156 0a78,78 0,1 1,-156 0" />
+    <!-- Bát nước chấm chả nướng -->
+    <path android:fillColor="#EF6C00" android:pathData="M126,92m-32,0a32,32 0,1 1,64 0a32,32 0,1 1,-64 0" />
+    <path android:fillColor="#6D4C41" android:pathData="M116,86m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0M136,96m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <!-- Đĩa bún trắng & rau sống -->
+    <path android:fillColor="#FFFFFF" android:pathData="M196,118m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <path android:fillColor="#43A047" android:pathData="M142,144m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+</vector>

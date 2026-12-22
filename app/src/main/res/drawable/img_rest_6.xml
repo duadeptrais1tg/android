@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Chè hẻm / Ăn vặt sắc màu -->
+    <path android:fillColor="#FCE4EC" android:pathData="M0,0h320v200h-320z" />
+    <!-- Ly chè nhiều tầng -->
+    <path android:fillColor="#FFFFFF" android:pathData="M122,55h76l-10,100h-56z" />
+    <path android:fillColor="#AB47BC" android:pathData="M130,125h60l-3,26h-54z" />
+    <path android:fillColor="#FFD54F" android:pathData="M127,95h66l-3,30h-60z" />
+    <path android:fillColor="#66BB6A" android:pathData="M125,70h70l-2,25h-66z" />
+    <!-- Ống hút / muỗng -->
+    <path android:fillColor="#EC407A" android:pathData="M175,32l12,0l-14,42l-10,0z" />
+</vector>

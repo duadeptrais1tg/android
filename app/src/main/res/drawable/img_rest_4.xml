@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bún bò Huế đậm đà -->
+    <path android:fillColor="#FFEBEE" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFCDD2" android:pathData="M160,105m-75,0a75,75 0,1 1,150 0a75,75 0,1 1,-150 0" />
+    <path android:fillColor="#B71C1C" android:pathData="M90,108h140c-8,36 -36,54 -70,54s-62,-18 -70,-54z" />
+    <path android:fillColor="#FF7043" android:pathData="M90,108a70,20 0,1 0,140 0a70,20 0,1 0,-140 0" />
+    <!-- Sợi bún to, chả cua & rau thơm -->
+    <path android:fillColor="#FFFDE7" android:pathData="M118,104h84v8h-84z" />
+    <path android:fillColor="#E65100" android:pathData="M142,98m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="#2E7D32" android:pathData="M180,100m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+</vector>

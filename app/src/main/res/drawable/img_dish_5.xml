@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Cơm hến Huế -->
+    <path android:fillColor="#F3E5F5" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#7B1FA2" android:pathData="M96,108h128c-8,32 -32,48 -64,48s-56,-16 -64,-48z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M96,108a64,18 0,1 0,128 0a64,18 0,1 0,-128 0" />
+    <path android:fillColor="#FFB300" android:pathData="M132,104m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0M176,106m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path android:fillColor="#43A047" android:pathData="M156,100m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+</vector>

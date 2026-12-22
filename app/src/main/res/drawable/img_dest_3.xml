@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bảo tàng Chứng tích Chiến tranh - Quận 3, TP.HCM -->
+    <path android:fillColor="#E3F2FD" android:pathData="M0,0h320v144h-320z" />
+    <path android:fillColor="#DCEDC8" android:pathData="M0,144h320v56h-320z" />
+    <!-- Khối nhà bảo tàng vàng đất & lam chắn nắng -->
+    <path android:fillColor="#FFB74D" android:pathData="M56,56h208v88h-208z" />
+    <path android:fillColor="#E65100" android:pathData="M48,48h224v10h-224z" />
+    <path android:fillColor="#FFF8E1" android:pathData="M74,70h28v24h-28zM118,70h28v24h-28zM174,70h28v24h-28zM218,70h28v24h-28z" />
+    <path android:fillColor="#5D4037" android:pathData="M136,110h48v34h-48z" />
+    <!-- Hàng cây cổ thụ xanh mát Quận 3 -->
+    <path android:fillColor="#6D4C41" android:pathData="M36,118h8v34h-8zM276,118h8v34h-8z" />
+    <path android:fillColor="#43A047" android:pathData="M40,104m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <path android:fillColor="#388E3C" android:pathData="M280,104m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Lối đi lát gạch -->
+    <path android:fillColor="#BCAAA4" android:pathData="M136,144l-24,56h96l-24,-56z" />
+</vector>

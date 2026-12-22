@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Đặc sản: Chè mè đen & Đậu hũ hạnh nhân -->
+    <path android:fillColor="#F5F5F5" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M96,106h128c-6,34 -31,52 -64,52s-58,-18 -64,-52z" />
+    <path android:fillColor="#CFD8DC" android:pathData="M96,106a64,19 0,1 0,128 0a64,19 0,1 0,-128 0" />
+    <path android:fillColor="#263238" android:pathData="M106,106a54,14 0,1 0,108 0a54,14 0,1 0,-108 0" />
+    <path android:fillColor="#FFF8E1" android:pathData="M140,101h15v9h-15zM162,104h15v9h-15z" />
+</vector>

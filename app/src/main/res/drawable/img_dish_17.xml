@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Đặc sản: Mì vịt tiềm thuốc bắc -->
+    <path android:fillColor="#EFEBE9" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#4E342E" android:pathData="M88,108h144c-6,36 -35,55 -72,55s-66,-19 -72,-55z" />
+    <path android:fillColor="#D7CCC8" android:pathData="M88,108a72,22 0,1 0,144 0a72,22 0,1 0,-144 0" />
+    <path android:fillColor="#5D4037" android:pathData="M100,108a60,16 0,1 0,120 0a60,16 0,1 0,-120 0" />
+    <path android:fillColor="#A1522B" android:pathData="M144,94c22,-6 44,4 44,16s-22,16 -44,10z" />
+    <path android:fillColor="#E53935" android:pathData="M124,104m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0M136,112m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

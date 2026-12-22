@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Ốc Thảo - Phố ẩm thực Vạn Kiếp -->
+    <path android:fillColor="#FBE9E7" android:pathData="M0,0h320v200h-320z" />
+    <!-- Đĩa ốc hương xào bơ tỏi vàng ươm -->
+    <path android:fillColor="#FFFFFF" android:pathData="M160,110m-86,0a86,52 0,1 1,172 0a86,52 0,1 1,-172 0" />
+    <path android:fillColor="#FFE082" android:pathData="M160,110m-72,0a72,40 0,1 1,144 0a72,40 0,1 1,-144 0" />
+    <!-- Các con ốc hương & lát tỏi phi, rau răm -->
+    <path android:fillColor="#8D6E63" android:pathData="M126,98m-12,0a12,10 0,1 1,24 0a12,10 0,1 1,-24 0M162,92m-12,0a12,10 0,1 1,24 0a12,10 0,1 1,-24 0M194,104m-12,0a12,10 0,1 1,24 0a12,10 0,1 1,-24 0M142,120m-12,0a12,10 0,1 1,24 0a12,10 0,1 1,-24 0M176,122m-12,0a12,10 0,1 1,24 0a12,10 0,1 1,-24 0" />
+    <path android:fillColor="#D7CCC8" android:pathData="M126,98m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0M162,92m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0M176,122m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path android:fillColor="#43A047" android:pathData="M110,114l14,-8l6,10zM196,124l14,-6l4,10z" />
+</vector>

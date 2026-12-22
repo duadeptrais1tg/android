@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Công viên Bến Bạch Đằng & Cầu Ba Son - Quận 1, TP.HCM -->
+    <path android:fillColor="#FFE0B2" android:pathData="M0,0h320v115h-320z" />
+    <path android:fillColor="#FFAB91" android:pathData="M0,68h320v47h-320z" />
+    <!-- Mặt trời hoàng hôn trên sông Sài Gòn -->
+    <path android:fillColor="#FF7043" android:pathData="M72,62m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <!-- Trụ tháp dây văng Cầu Ba Son -->
+    <path android:fillColor="#FFFFFF" android:pathData="M204,30l8,85h-12z" />
+    <path android:fillColor="#FFF3E0" android:pathData="M204,38l-68,77h4l64,-72zM204,52l-48,63h4l44,-58zM208,38l68,77h-4l-64,-72zM208,52l48,63h-4l-44,-58z" />
+    <path android:fillColor="#ECEFF1" android:pathData="M116,110h194v6h-194z" />
+    <!-- Sông Sài Gòn xanh biếc -->
+    <path android:fillColor="#26A69A" android:pathData="M0,115h320v45h-320z" />
+    <path android:fillColor="#80CBC4" android:pathData="M32,132h84v3h-84zM186,142h92v3h-92z" />
+    <!-- Bãi cỏ và đường dạo bộ Bến Bạch Đằng -->
+    <path android:fillColor="#66BB6A" android:pathData="M0,156h320v44h-320z" />
+    <path android:fillColor="#ECEFF1" android:pathData="M0,156h320v10h-320z" />
+</vector>

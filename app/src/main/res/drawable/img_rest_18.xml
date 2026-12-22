@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Mì Vịt Tiềm Thiêm Huy - Quận 5 -->
+    <path android:fillColor="#FBE9E7" android:pathData="M0,0h320v200h-320z" />
+    <!-- Tô mì nước dùng thuốc bắc nâu hổ phách -->
+    <path android:fillColor="#B71C1C" android:pathData="M86,108h148c-7,38 -36,58 -74,58s-67,-20 -74,-58z" />
+    <path android:fillColor="#FFF3E0" android:pathData="M86,108a74,23 0,1 0,148 0a74,23 0,1 0,-148 0" />
+    <path android:fillColor="#5D4037" android:pathData="M98,108a62,17 0,1 0,124 0a62,17 0,1 0,-124 0" />
+    <!-- Sợi mì trứng vàng, đùi vịt tiềm nâu bóng & cải ngọt xanh -->
+    <path android:fillColor="#FFD54F" android:pathData="M114,104h46v8h-46z" />
+    <path android:fillColor="#8D4E2A" android:pathData="M150,92c22,-6 44,4 44,16s-22,16 -44,10z" />
+    <path android:fillColor="#FFE0B2" android:pathData="M192,98h18v6h-18z" />
+    <path android:fillColor="#43A047" android:pathData="M120,96c10,-8 26,-6 30,4c-10,6 -22,4 -30,-4z" />
+</vector>

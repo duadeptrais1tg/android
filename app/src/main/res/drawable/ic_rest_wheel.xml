@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Icon Vòng quay ẩm thực -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12,2l-2.2,3.2c0.7,-0.1 1.4,-0.2 2.2,-0.2s1.5,0.1 2.2,0.2L12,2zM12,6c-4.42,0 -8,3.58 -8,8s3.58,8 8,8s8,-3.58 8,-8S16.42,6 12,6zM13,8.08c2.39,0.39 4.31,2.22 4.82,4.58l-4.82,-1.93V8.08zM11,8.08v2.65L6.18,12.66C6.69,10.3 8.61,8.47 11,8.08zM6.08,14.77l4.52,-1.81l-2.42,4.24C6.98,16.61 6.22,15.76 6.08,14.77zM9.87,19.58L12,15.85l2.13,3.73c-0.68,0.27 -1.39,0.42 -2.13,0.42S10.55,19.85 9.87,19.58zM15.82,17.2l-2.42,-4.24l4.52,1.81C17.78,15.76 17.02,16.61 15.82,17.2z" />
+</vector>

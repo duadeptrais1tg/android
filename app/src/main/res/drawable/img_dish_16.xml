@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Đặc sản: Hủ tiếu mì hoành thánh Chợ Lớn -->
+    <path android:fillColor="#FBE9E7" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#C62828" android:pathData="M88,108h144c-6,36 -35,55 -72,55s-66,-19 -72,-55z" />
+    <path android:fillColor="#FFF8E1" android:pathData="M88,108a72,22 0,1 0,144 0a72,22 0,1 0,-144 0" />
+    <path android:fillColor="#FFE082" android:pathData="M102,108a58,15 0,1 0,116 0a58,15 0,1 0,-116 0" />
+    <!-- Hoành thánh vàng & hẹ xanh -->
+    <path android:fillColor="#FFB74D" android:pathData="M126,102l14,-8l14,8l-6,12h-16zM164,104l14,-8l14,8l-6,12h-16z" />
+    <path android:fillColor="#43A047" android:pathData="M146,112h26v4h-26z" />
+</vector>

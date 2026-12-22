@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Súp Cua Thảo - Chợ Hồ Thị Kỷ -->
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFE0B2" android:pathData="M160,106m-76,0a76,76 0,1 1,152 0a76,76 0,1 1,-152 0" />
+    <!-- Chén súp cua nóng sánh -->
+    <path android:fillColor="#E65100" android:pathData="M90,108h140c-6,36 -34,56 -70,56s-64,-20 -70,-56z" />
+    <path android:fillColor="#FFF8E1" android:pathData="M90,108a70,22 0,1 0,140 0a70,22 0,1 0,-140 0" />
+    <path android:fillColor="#FFCC80" android:pathData="M102,108a58,16 0,1 0,116 0a58,16 0,1 0,-116 0" />
+    <!-- Thịt cua đỏ cam, trứng cút & trứng bắc thảo -->
+    <path android:fillColor="#D84315" android:pathData="M122,104h24v7h-24zM168,108h22v6h-22z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M150,102m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path android:fillColor="#37474F" android:pathData="M180,100m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path android:fillColor="#43A047" android:pathData="M138,112m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

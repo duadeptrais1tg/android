@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Cà phê muối / Cà phê biển -->
+    <path android:fillColor="#E3F2FD" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#BBDEFB" android:pathData="M0,145h320v55h-320z" />
+    <!-- Ly cà phê đá kem muối -->
+    <path android:fillColor="#4E342E" android:pathData="M124,78h72l-8,82h-56z" />
+    <path android:fillColor="#FFF8E1" android:pathData="M121,56h78l-3,24h-72z" />
+    <path android:fillColor="#8D6E63" android:pathData="M134,102h16v16h-16zM164,114h16v16h-16z" />
+    <path android:fillColor="#26A69A" android:pathData="M174,30h8l-10,32h-8z" />
+</vector>

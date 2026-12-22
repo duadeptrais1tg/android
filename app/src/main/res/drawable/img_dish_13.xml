@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Đặc sản: Súp cua trứng bắc thảo -->
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FF7043" android:pathData="M92,106h136c-6,36 -33,54 -68,54s-62,-18 -68,-54z" />
+    <path android:fillColor="#FFE0B2" android:pathData="M92,106a68,20 0,1 0,136 0a68,20 0,1 0,-136 0" />
+    <path android:fillColor="#FFCC80" android:pathData="M104,106a56,15 0,1 0,112 0a56,15 0,1 0,-112 0" />
+    <path android:fillColor="#37474F" android:pathData="M148,100m-11,0a11,8 0,1 1,22 0a11,8 0,1 1,-22 0" />
+    <path android:fillColor="#D84315" android:pathData="M120,104h22v6h-22zM174,105h20v6h-20z" />
+    <path android:fillColor="#43A047" android:pathData="M160,112m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

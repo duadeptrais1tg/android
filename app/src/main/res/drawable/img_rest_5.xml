@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Ẩm thực Chay thanh tịnh -->
+    <path android:fillColor="#E8F5E9" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#C8E6C9" android:pathData="M160,102m-72,0a72,72 0,1 1,144 0a72,72 0,1 1,-144 0" />
+    <!-- Đĩa món chay & lá sen xanh -->
+    <path android:fillColor="#66BB6A" android:pathData="M160,102m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+    <path android:fillColor="#FFF9C4" android:pathData="M145,88h32v28h-32z" />
+    <path android:fillColor="#FF8A65" android:pathData="M135,105m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="#8D6E63" android:pathData="M182,108m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+</vector>
