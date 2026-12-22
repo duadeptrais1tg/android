@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    (Phần A) Options Menu của MainActivity – các mục nằm trong dấu ⋮ trên toolbar.
+    showAsAction="never": luôn nằm trong menu tràn (overflow), không hiện thành icon.
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_auth_settings"
+        android:icon="@drawable/ic_auth_settings"
+        android:orderInCategory="100"
+        android:title="@string/auth_menu_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_auth_about"
+        android:icon="@drawable/ic_auth_info"
+        android:orderInCategory="101"
+        android:title="@string/auth_menu_about"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_auth_logout"
+        android:icon="@drawable/ic_auth_logout"
+        android:orderInCategory="102"
+        android:title="@string/auth_menu_logout"
+        app:showAsAction="never" />
+</menu>
