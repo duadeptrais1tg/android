@@ -14,7 +14,6 @@
     <string name="auth_no_account">Chưa có tài khoản? <b>Đăng ký</b></string>
     <string name="auth_welcome">Xin chào, %1$s!</string>
     <string name="auth_login_failed">Sai tên đăng nhập hoặc mật khẩu</string>
-    <string name="auth_demo_accounts">Tài khoản thử: admin / admin123 – nguyenvana / 123456</string>
 
     <!-- Đăng ký -->
     <string name="auth_register_title">Tạo tài khoản</string>
@@ -42,7 +41,6 @@
     <string name="auth_avatar">Ảnh đại diện</string>
     <string name="auth_username_display">\@%1$s</string>
     <string name="auth_role_admin">Quản trị viên</string>
-    <string name="auth_role_user">Thành viên</string>
     <plurals name="auth_review_count">
         <item quantity="other">%1$d đánh giá đã viết</item>
     </plurals>
@@ -90,7 +88,8 @@
     <string name="auth_favorites_swipe_hint">Vuốt sang trái để bỏ yêu thích</string>
     <string name="auth_favorites_empty_title">Chưa có quán yêu thích nào</string>
     <string name="auth_favorites_empty_message">Bấm biểu tượng ♥ ở Trang chủ hoặc trang chi tiết quán để lưu lại những quán bạn thích.</string>
-    <string name="auth_favorite_removed">Đã bỏ "%1$s" khỏi yêu thích</string>
+    <!-- Dấu " trong strings.xml phải viết \" (nếu không Android sẽ bỏ mất) -->
+    <string name="auth_favorite_removed">Đã bỏ \"%1$s\" khỏi yêu thích</string>
     <string name="auth_undo">Hoàn tác</string>
     <string name="auth_favorite_rating">★ %1$.1f · %2$d đánh giá</string>
     <string name="auth_favorite_no_rating">Chưa có đánh giá</string>
