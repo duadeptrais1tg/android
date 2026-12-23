@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Cao lầu Hội An -->
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#6D4C41" android:pathData="M96,106h128c-8,32 -32,48 -64,48s-56,-16 -64,-48z" />
+    <path android:fillColor="#FFD54F" android:pathData="M96,106a64,18 0,1 0,128 0a64,18 0,1 0,-128 0" />
+    <path android:fillColor="#BF360C" android:pathData="M128,98h26v12h-26z" />
+    <path android:fillColor="#2E7D32" android:pathData="M178,102m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+</vector>

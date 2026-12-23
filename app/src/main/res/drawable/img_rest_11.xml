@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bánh mì Hội An giòn rụm -->
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h320v200h-320z" />
+    <!-- Ổ bánh mì vàng ươm kẹp nhân đầy đặn -->
+    <path android:fillColor="#43A047" android:pathData="M82,94c25,-16 131,-16 156,0z" />
+    <path android:fillColor="#E53935" android:pathData="M95,96c20,-10 110,-10 130,0z" />
+    <path android:fillColor="#FB8C00" android:pathData="M70,104c18,-32 162,-32 180,0c-18,34 -162,34 -180,0z" />
+    <path android:fillColor="#FFE082" android:pathData="M112,96l16,10l-4,4l-16,-10zM152,94l16,10l-4,4l-16,-10zM192,96l16,10l-4,4l-16,-10z" />
+</vector>

@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Mì Quảng Đà Nẵng -->
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#F57F17" android:pathData="M94,106h132c-8,34 -34,50 -66,50s-58,-16 -66,-50z" />
+    <path android:fillColor="#FFE082" android:pathData="M94,106a66,18 0,1 0,132 0a66,18 0,1 0,-132 0" />
+    <path android:fillColor="#FF5722" android:pathData="M132,100h26v10h-26z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M174,102m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+</vector>

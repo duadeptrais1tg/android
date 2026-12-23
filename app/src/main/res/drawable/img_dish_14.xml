@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Đặc sản: Bún Num Bò Chóc Campuchia -->
+    <path android:fillColor="#FFFDE7" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#795548" android:pathData="M90,106h140c-6,36 -34,54 -70,54s-64,-18 -70,-54z" />
+    <path android:fillColor="#FFF9C4" android:pathData="M90,106a70,21 0,1 0,140 0a70,21 0,1 0,-140 0" />
+    <path android:fillColor="#FBC02D" android:pathData="M102,106a58,15 0,1 0,116 0a58,15 0,1 0,-116 0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M122,102h34v8h-34z" />
+    <path android:fillColor="#388E3C" android:pathData="M162,99h28v5h-28zM156,108h24v5h-24z" />
+</vector>

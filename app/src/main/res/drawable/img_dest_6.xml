@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Khu Phố Hoa - Chợ Lớn Quận 5, TP.HCM -->
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h320v152h-320z" />
+    <path android:fillColor="#D7CCC8" android:pathData="M0,152h320v48h-320z" />
+    <!-- Cổng tam quan mái ngói lưu ly xanh - vàng đặc trưng Chợ Lớn -->
+    <path android:fillColor="#C62828" android:pathData="M72,68h18v84h-18zM230,68h18v84h-18zM114,78h14v74h-14zM192,78h14v74h-14z" />
+    <path android:fillColor="#2E7D32" android:pathData="M48,68l32,-20h160l32,20z" />
+    <path android:fillColor="#FFB300" android:pathData="M62,70h196v10h-196z" />
+    <path android:fillColor="#1B5E20" android:pathData="M96,48l24,-16h80l24,16z" />
+    <!-- Biển hiệu vàng chữ đỏ -->
+    <path android:fillColor="#FFD54F" android:pathData="M128,78h64v22h-64z" />
+    <path android:fillColor="#B71C1C" android:pathData="M138,85h44v8h-44z" />
+    <!-- Đèn lồng đỏ treo hai bên -->
+    <path android:fillColor="#D32F2F" android:pathData="M58,92m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0M262,92m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path android:fillColor="#FFD54F" android:pathData="M56,103h4v8h-4zM260,103h4v8h-4z" />
+</vector>

@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bánh bèo nậm lọc Huế -->
+    <path android:fillColor="#E8F5E9" android:pathData="M0,0h320v200h-320z" />
+    <!-- Bộ chén bánh bèo tôm cháy -->
+    <path android:fillColor="#FFFFFF" android:pathData="M110,88m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0M210,88m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0M160,136m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <path android:fillColor="#FF7043" android:pathData="M110,88m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0M210,88m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0M160,136m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+</vector>

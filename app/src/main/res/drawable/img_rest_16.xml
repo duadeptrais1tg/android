@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Điểm Tâm & Hủ Tiếu Mì Tiến Phát - Quận 5 -->
+    <path android:fillColor="#FFEBEE" android:pathData="M0,0h320v200h-320z" />
+    <!-- Xửng tre hấp dimsum truyền thống Chợ Lớn -->
+    <path android:fillColor="#D7A86E" android:pathData="M82,102h156v46c0,14 -34,24 -78,24s-78,-10 -78,-24z" />
+    <path android:fillColor="#BC8F52" android:pathData="M82,122h156v6h-156z" />
+    <path android:fillColor="#F5DEB3" android:pathData="M82,102a78,24 0,1 0,156 0a78,24 0,1 0,-156 0" />
+    <path android:fillColor="#8D6E63" android:pathData="M92,102a68,18 0,1 0,136 0a68,18 0,1 0,-136 0" />
+    <!-- Há cảo & xíu mại trắng ngà chấm trứng cua cam -->
+    <path android:fillColor="#FFF8E1" android:pathData="M134,98m-15,0a15,12 0,1 1,30 0a15,12 0,1 1,-30 0M172,94m-15,0a15,12 0,1 1,30 0a15,12 0,1 1,-30 0M156,108m-15,0a15,12 0,1 1,30 0a15,12 0,1 1,-30 0" />
+    <path android:fillColor="#FF7043" android:pathData="M134,95m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0M172,91m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0M156,105m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

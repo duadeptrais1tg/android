@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Chợ Bến Thành - Quận 1, TP.HCM -->
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFE0B2" android:pathData="M0,148h320v52h-320z" />
+    <!-- Mặt trời nắng ấm Sài Gòn -->
+    <path android:fillColor="#FFD54F" android:pathData="M262,46m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Hai dãy nhà chợ vàng kem & mái ngói đỏ -->
+    <path android:fillColor="#D84315" android:pathData="M24,112l36,-22h200l36,22z" />
+    <path android:fillColor="#FFF3C4" android:pathData="M34,112h252v46h-252z" />
+    <path android:fillColor="#8D6E63" android:pathData="M56,126h22v32h-22zM94,126h22v32h-22zM204,126h22v32h-22zM242,126h22v32h-22z" />
+    <!-- Tháp đồng hồ Cửa Nam biểu tượng -->
+    <path android:fillColor="#BF360C" android:pathData="M118,62l42,-26l42,26z" />
+    <path android:fillColor="#FFE082" android:pathData="M126,62h68v96h-68z" />
+    <!-- Mặt đồng hồ tròn -->
+    <path android:fillColor="#FFFFFF" android:pathData="M160,86m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <path android:fillColor="#2E7D32" android:pathData="M160,86m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M159,77h2v10h-2zM160,85h8v2h-8z" />
+    <!-- Cổng vòm chính -->
+    <path android:fillColor="#5D4037" android:pathData="M142,122a18,18 0,0 1,36 0v36h-36z" />
+</vector>

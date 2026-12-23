@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bánh mì Phượng / Bánh hoa hồng trắng Hội An -->
+    <path android:fillColor="#FBE9E7" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#43A047" android:pathData="M90,96c22,-14 118,-14 140,0z" />
+    <path android:fillColor="#FB8C00" android:pathData="M78,106c16,-28 148,-28 164,0c-16,30 -148,30 -164,0z" />
+    <path android:fillColor="#FFE082" android:pathData="M120,98l14,8l-3,4l-14,-8zM160,98l14,8l-3,4l-14,-8z" />
+</vector>

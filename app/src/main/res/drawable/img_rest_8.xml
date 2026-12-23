@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="120dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Bún chả cá Đà Nẵng -->
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h320v200h-320z" />
+    <path android:fillColor="#FFE082" android:pathData="M160,104m-72,0a72,72 0,1 1,144 0a72,72 0,1 1,-144 0" />
+    <path android:fillColor="#0277BD" android:pathData="M92,108h136c-8,34 -34,52 -68,52s-60,-18 -68,-52z" />
+    <path android:fillColor="#FFB300" android:pathData="M92,108a68,20 0,1 0,136 0a68,20 0,1 0,-136 0" />
+    <!-- Miếng chả cá chiên vàng & hành ngò -->
+    <path android:fillColor="#E65100" android:pathData="M126,98h28v14h-28zM164,102h28v12h-28z" />
+    <path android:fillColor="#2E7D32" android:pathData="M158,96m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>
