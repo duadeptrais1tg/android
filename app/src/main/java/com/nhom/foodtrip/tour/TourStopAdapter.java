@@ -1,9 +1,11 @@
 package com.nhom.foodtrip.tour;
 
 import android.content.Context;
+import android.graphics.Paint;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.CheckBox;
 import android.widget.ImageButton;
 import android.widget.TextView;
 
@@ -22,20 +24,21 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-/** (Phần C) Adapter danh sách điểm dừng của 1 chuyến (đã sắp theo giờ ghé). */
 public class TourStopAdapter extends RecyclerView.Adapter<TourStopAdapter.StopHolder> {
 
     public interface Listener {
         void onStopClick(TourStop stop);
 
         void onStopDelete(TourStop stop);
+
+        void onStopDoneChanged(TourStop stop, boolean done);
     }
 
     private final Context context;
     private final Listener listener;
     private final RestaurantDao restaurantDao;
     private final List<TourStop> items = new ArrayList<>();
-    private final SimpleDateFormat timeFormat = new SimpleDateFormat("HH:mm", Locale.getDefault());
+    private final SimpleDateFormat timeFormat = new SimpleDateFormat("HH:mm\ndd/MM", Locale.getDefault());
 
     public TourStopAdapter(Context context, Listener listener) {
         this.context = context;
@@ -61,12 +64,18 @@ public class TourStopAdapter extends RecyclerView.Adapter<TourStopAdapter.StopHo
         TourStop s = items.get(position);
         h.tvTime.setText(context.getString(R.string.tour_stop_time, timeFormat.format(new Date(s.getVisitTime()))));
 
-        Restaurant r = restaurantDao.getById(s.getRestaurantId()); // phần B cung cấp
+        Restaurant r = restaurantDao.getById(s.getRestaurantId());
         h.tvRestaurant.setText(r != null ? r.getName() : context.getString(R.string.tour_unknown_restaurant));
+        int flags = h.tvRestaurant.getPaintFlags();
+        h.tvRestaurant.setPaintFlags(s.isDone() ? flags | Paint.STRIKE_THRU_TEXT_FLAG : flags & ~Paint.STRIKE_THRU_TEXT_FLAG);
 
         boolean hasNote = s.getNote() != null && !s.getNote().trim().isEmpty();
         h.tvNote.setVisibility(hasNote ? View.VISIBLE : View.GONE);
         h.tvNote.setText(s.getNote());
+
+        h.cbDone.setOnCheckedChangeListener(null);
+        h.cbDone.setChecked(s.isDone());
+        h.cbDone.setOnCheckedChangeListener((b, checked) -> listener.onStopDoneChanged(s, checked));
 
         h.itemView.setOnClickListener(v -> listener.onStopClick(s));
         h.btnMore.setOnClickListener(v -> {
@@ -89,6 +98,7 @@ public class TourStopAdapter extends RecyclerView.Adapter<TourStopAdapter.StopHo
     }
 
     static class StopHolder extends RecyclerView.ViewHolder {
+        final CheckBox cbDone;
         final TextView tvTime;
         final TextView tvRestaurant;
         final TextView tvNote;
@@ -96,6 +106,7 @@ public class TourStopAdapter extends RecyclerView.Adapter<TourStopAdapter.StopHo
 
         StopHolder(@NonNull View itemView) {
             super(itemView);
+            cbDone = itemView.findViewById(R.id.cb_stop_done);
             tvTime = itemView.findViewById(R.id.tv_stop_time);
             tvRestaurant = itemView.findViewById(R.id.tv_stop_restaurant);
             tvNote = itemView.findViewById(R.id.tv_stop_note);

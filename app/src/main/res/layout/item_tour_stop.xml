@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 1 điểm dừng: giờ ghé, tên quán, ghi chú -->
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     style="?attr/materialCardViewOutlinedStyle"
     android:layout_width="match_parent"
@@ -14,11 +13,19 @@
         android:layout_height="wrap_content"
         android:gravity="center_vertical"
         android:orientation="horizontal"
-        android:padding="12dp">
+        android:paddingVertical="12dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="12dp">
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/cb_stop_done"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/tour_stop_done" />
 
         <TextView
             android:id="@+id/tv_stop_time"
-            android:layout_width="64dp"
+            android:layout_width="72dp"
             android:layout_height="wrap_content"
             android:textAppearance="?attr/textAppearanceTitleMedium"
             android:textColor="?attr/colorPrimary" />

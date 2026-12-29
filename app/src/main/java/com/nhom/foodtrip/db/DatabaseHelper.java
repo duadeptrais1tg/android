@@ -4,19 +4,12 @@ import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 
-/**
- * SQLiteOpenHelper dùng chung (singleton) cho toàn app.
- * - Câu CREATE TABLE của từng bảng nằm trong DAO tương ứng (hằng số CREATE_TABLE).
- * - Dữ liệu mẫu nằm trong SeedData (mỗi bảng 1 hàm seedXxx).
- * Đổi lược đồ: báo cả nhóm và TĂNG DATABASE_VERSION.
- */
 public class DatabaseHelper extends SQLiteOpenHelper {
     public static final String DATABASE_NAME = "foodtrip.db";
-    public static final int DATABASE_VERSION = 1;
+    public static final int DATABASE_VERSION = 2;
 
     private static DatabaseHelper instance;
 
-    /** Dùng 1 thể hiện duy nhất để tránh mở nhiều kết nối tới cùng file DB. */
     public static synchronized DatabaseHelper getInstance(Context context) {
         if (instance == null) {
             instance = new DatabaseHelper(context.getApplicationContext());
@@ -31,13 +24,11 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     @Override
     public void onConfigure(SQLiteDatabase db) {
         super.onConfigure(db);
-        // SQLite mặc định TẮT khóa ngoại -> bật để ON DELETE CASCADE hoạt động
         db.setForeignKeyConstraintsEnabled(true);
     }
 
     @Override
     public void onCreate(SQLiteDatabase db) {
-        // Thứ tự tạo bảng: bảng cha trước, bảng con sau
         db.execSQL(UserDao.CREATE_TABLE);
         db.execSQL(DestinationDao.CREATE_TABLE);
         db.execSQL(RestaurantDao.CREATE_TABLE);
@@ -52,7 +43,12 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
-        // Đồ án: xóa hết và tạo lại (mất dữ liệu cũ) – đơn giản, dễ giải thích
+        if (oldVersion == 1) {
+            db.execSQL("ALTER TABLE " + TourDao.TABLE + " ADD COLUMN rating INTEGER DEFAULT 0");
+            db.execSQL("ALTER TABLE " + TourDao.TABLE + " ADD COLUMN review TEXT");
+            db.execSQL("ALTER TABLE " + TourDao.TABLE_STOPS + " ADD COLUMN done INTEGER DEFAULT 0");
+            return;
+        }
         db.execSQL("DROP TABLE IF EXISTS " + TourDao.TABLE_STOPS);
         db.execSQL("DROP TABLE IF EXISTS " + TourDao.TABLE);
         db.execSQL("DROP TABLE IF EXISTS " + FavoriteDao.TABLE);

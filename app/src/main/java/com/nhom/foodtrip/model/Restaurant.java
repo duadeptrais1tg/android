@@ -1,9 +1,12 @@
 package com.nhom.foodtrip.model;
 
 import java.io.Serializable;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/** Ánh xạ 1 dòng của bảng restaurants. */
 public class Restaurant implements Serializable {
+    private static final Pattern HOURS = Pattern.compile("(\\d{1,2}):(\\d{2})\\s*-\\s*(\\d{1,2}):(\\d{2})");
+
     private long id;
     private String name;
     private String address;
@@ -59,4 +62,14 @@ public class Restaurant implements Serializable {
 
     public long getCreatedBy() { return createdBy; }
     public void setCreatedBy(long createdBy) { this.createdBy = createdBy; }
+
+    public boolean isOpenAt(int hour, int minute) {
+        if (description == null) return true;
+        Matcher m = HOURS.matcher(description);
+        if (!m.find()) return true;
+        int open = Integer.parseInt(m.group(1)) * 60 + Integer.parseInt(m.group(2));
+        int close = Integer.parseInt(m.group(3)) * 60 + Integer.parseInt(m.group(4));
+        int t = hour * 60 + minute;
+        return open <= close ? t >= open && t < close : t >= open || t < close;
+    }
 }

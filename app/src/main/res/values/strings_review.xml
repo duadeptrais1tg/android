@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Chuỗi phần C (Đánh giá & lịch trình). Prefix: review_, tour_ -->
 <resources>
-    <!-- ===== Đánh giá: danh sách ===== -->
     <string name="review_title_my_reviews">Đánh giá của tôi</string>
     <string name="review_count_format">%1$d đánh giá</string>
     <string name="review_avg_format">%1$.1f</string>
@@ -27,7 +25,6 @@
     <string name="review_photo_desc">Ảnh đánh giá</string>
     <string name="review_avatar_desc">Ảnh đại diện</string>
 
-    <!-- ===== Đánh giá: viết/sửa ===== -->
     <string name="review_write_title">Viết đánh giá</string>
     <string name="review_edit_title">Sửa đánh giá</string>
     <string name="review_write_rating_label">Chấm điểm của bạn</string>
@@ -46,7 +43,6 @@
     <string name="review_write_discard_keep">Tiếp tục nhập</string>
     <string name="review_write_discard_leave">Thoát</string>
 
-    <!-- ===== Lịch trình ===== -->
     <string name="tour_title">Lịch trình food tour</string>
     <string name="tour_empty">Chưa có chuyến food tour nào.\nBấm nút + để tạo chuyến đầu tiên!</string>
     <string name="tour_create">Tạo chuyến mới</string>
@@ -55,14 +51,12 @@
     <string name="tour_create_date_label">Ngày đi: %1$s</string>
     <string name="tour_created">Đã tạo chuyến đi</string>
     <string name="tour_login_required">Vui lòng đăng nhập để dùng lịch trình</string>
-    <!-- Tiếng Việt chỉ có dạng số nhiều "other"; dùng plurals để Lint (PluralsCandidate) không cảnh báo -->
     <plurals name="tour_item_stops">
         <item quantity="other">%1$d điểm dừng</item>
     </plurals>
     <string name="tour_deleted">Đã xóa chuyến đi</string>
     <string name="tour_undo">Hoàn tác</string>
 
-    <!-- Chi tiết chuyến -->
     <string name="tour_detail_not_found">Không tìm thấy chuyến đi</string>
     <string name="tour_detail_date">Ngày đi: %1$s</string>
     <string name="tour_detail_stops_empty">Chưa có điểm dừng nào.\nHãy thêm quán vào chuyến đi!</string>
@@ -78,7 +72,6 @@
     <string name="tour_stop_menu_more">Tùy chọn điểm dừng</string>
     <string name="tour_unknown_restaurant">Quán không xác định</string>
 
-    <!-- Thêm điểm dừng -->
     <string name="tour_add_stop_title">Thêm vào lịch trình</string>
     <string name="tour_add_stop_restaurant">Quán ăn</string>
     <string name="tour_add_stop_tour">Chuyến đi</string>
@@ -91,15 +84,36 @@
     <string name="tour_add_stop_no_restaurant">Chưa có quán nào để chọn</string>
     <string name="tour_add_stop_saved">Đã thêm điểm dừng</string>
     <string name="tour_add_stop_saved_reminder">Đã thêm điểm dừng, sẽ nhắc trước 15 phút</string>
+    <string name="tour_add_stop_none_open">Không có quán nào mở vào giờ này</string>
+    <string name="tour_add_stop_closed">Quán đóng cửa vào giờ này, chọn giờ khác nhé</string>
+    <string name="tour_session_morning">sáng</string>
+    <string name="tour_session_noon">trưa</string>
+    <string name="tour_session_afternoon">chiều</string>
+    <string name="tour_session_evening">tối</string>
+    <string name="tour_add_stop_date_label">Ngày ghé: %1$s</string>
+    <string name="tour_add_stop_pick_time_first">Chọn ngày giờ ghé trước để xem quán đang mở</string>
 
-    <!-- Xin quyền thông báo -->
+    <string name="tour_stop_done">Đã hoàn thành</string>
+    <string name="tour_detail_progress">Đã hoàn thành %1$d/%2$d điểm dừng</string>
+    <string name="tour_stop_review_title">Đánh giá quán</string>
+    <string name="tour_stop_review_message">Bạn đã ghé %1$s. Đánh giá quán này luôn nhé?</string>
+    <string name="tour_stop_review_ok">Đánh giá</string>
+    <string name="tour_later">Để sau</string>
+    <string name="tour_review_title">Đánh giá chuyến đi</string>
+    <string name="tour_review_message">Bạn đã hoàn thành hết các điểm dừng. Chuyến food tour này thế nào?</string>
+    <string name="tour_review_hint">Cảm nhận về chuyến đi (không bắt buộc)</string>
+    <string name="tour_review_save">Lưu</string>
+    <string name="tour_review_saved">Đã lưu đánh giá chuyến đi</string>
+    <string name="tour_review_tap">Chạm để đánh giá chuyến đi</string>
+    <string name="tour_review_summary_short">Đánh giá chuyến: %1$s</string>
+    <string name="tour_review_summary">Đánh giá chuyến: %1$s · %2$s</string>
+
     <string name="tour_perm_title">Cho phép thông báo</string>
     <string name="tour_perm_rationale">FoodTrip cần quyền thông báo để nhắc bạn trước giờ ghé quán 15 phút.</string>
     <string name="tour_perm_allow">Cho phép</string>
     <string name="tour_perm_denied_title">Chưa có quyền thông báo</string>
     <string name="tour_perm_denied_message">Bạn đã từ chối nên sẽ không nhận được nhắc giờ. Điểm dừng vẫn được lưu. Bạn có thể bật lại trong Cài đặt hệ thống của ứng dụng.</string>
 
-    <!-- Thông báo -->
     <string name="tour_notif_reminder_title">Nhắc lịch trình</string>
     <string name="tour_notif_reminder_text">Sắp đến giờ ăn tại %1$s</string>
     <string name="tour_notif_service_title">FoodTrip</string>
