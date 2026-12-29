@@ -14,8 +14,6 @@ import android.widget.RatingBar;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import androidx.activity.result.ActivityResultLauncher;
-import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -29,7 +27,6 @@ import com.nhom.foodtrip.db.RestaurantDao;
 import com.nhom.foodtrip.db.ReviewDao;
 import com.nhom.foodtrip.model.Restaurant;
 import com.nhom.foodtrip.review.ReviewListFragment;
-import com.nhom.foodtrip.review.WriteReviewActivity;
 import com.nhom.foodtrip.tour.AddTourStopActivity;
 import com.nhom.foodtrip.util.Constants;
 import com.nhom.foodtrip.util.ImageUtils;
@@ -47,7 +44,6 @@ import java.util.Locale;
  *      + ACTION_VIEW ("geo:lat,lng?q=...") mở bản đồ, có fallback mở Google Maps trên trình duyệt
  *        khi máy không cài ứng dụng bản đồ (bắt ActivityNotFoundException).
  *      + ACTION_SEND ("text/plain") + Intent.createChooser chia sẻ thông tin quán.
- *  - registerForActivityResult mở WriteReviewActivity (phần C), nhận RESULT_OK để cập nhật điểm sao.
  *  - FragmentTransaction nhúng ReviewListFragment.newInstance(restaurantId) (phần C) vào FrameLayout.
  */
 public class RestaurantDetailActivity extends AppCompatActivity {
@@ -74,20 +70,6 @@ public class RestaurantDetailActivity extends AppCompatActivity {
     private TextView tvPrice;
     private TextView tvPhone;
     private TextView tvDescription;
-
-    /**
-     * Launcher nhận kết quả trả về từ WriteReviewActivity (phần C).
-     * Khi người dùng lưu đánh giá thành công (RESULT_OK) -> tính lại điểm trung bình & làm mới danh sách review.
-     */
-    private final ActivityResultLauncher<Intent> writeReviewLauncher = registerForActivityResult(
-            new ActivityResultContracts.StartActivityForResult(),
-            result -> {
-                if (result.getResultCode() == RESULT_OK) {
-                    refreshRatingSummary();
-                    embedReviewListFragment();
-                }
-            }
-    );
 
     /** HỢP ĐỒNG: các phần A, B, C mở trang chi tiết quán qua hàm tĩnh này. */
     public static void start(Context context, long restaurantId) {
@@ -168,20 +150,12 @@ public class RestaurantDetailActivity extends AppCompatActivity {
         MaterialButton btnCall = findViewById(R.id.btn_detail_call);
         MaterialButton btnDirections = findViewById(R.id.btn_detail_directions);
         MaterialButton btnShare = findViewById(R.id.btn_detail_share);
-        MaterialButton btnWriteReview = findViewById(R.id.btn_detail_write_review);
         MaterialButton btnAddTour = findViewById(R.id.btn_detail_add_tour);
 
         btnCall.setOnClickListener(v -> handleDialPhone());
         btnDirections.setOnClickListener(v -> handleOpenDirections());
         btnShare.setOnClickListener(v -> handleShareRestaurant());
         btnFavorite.setOnClickListener(v -> handleToggleFavorite());
-
-        // Mở màn hình Viết đánh giá của phần C bằng registerForActivityResult
-        btnWriteReview.setOnClickListener(v -> {
-            Intent intent = new Intent(this, WriteReviewActivity.class);
-            intent.putExtra(Constants.EXTRA_RESTAURANT_ID, restaurantId);
-            writeReviewLauncher.launch(intent);
-        });
 
         // Mở màn hình Thêm điểm dừng vào lịch trình của phần C
         btnAddTour.setOnClickListener(v -> {
@@ -338,14 +312,10 @@ public class RestaurantDetailActivity extends AppCompatActivity {
             Uri webUri = Uri.parse("https://www.google.com/maps/search/?api=1&query="
                     + Uri.encode(webQuery));
             Intent webIntent = new Intent(Intent.ACTION_VIEW, webUri);
-            if (webIntent.resolveActivity(getPackageManager()) != null) {
+            try {
                 startActivity(webIntent);
-            } else {
-                try {
-                    startActivity(webIntent);
-                } catch (ActivityNotFoundException ex) {
-                    Toast.makeText(this, R.string.rest_no_map_app, Toast.LENGTH_SHORT).show();
-                }
+            } catch (ActivityNotFoundException ex) {
+                Toast.makeText(this, R.string.rest_no_map_app, Toast.LENGTH_SHORT).show();
             }
         }
     }

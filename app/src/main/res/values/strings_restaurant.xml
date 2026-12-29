@@ -62,9 +62,6 @@
     <string name="rest_action_call">Gọi điện</string>
     <string name="rest_action_directions">Chỉ đường</string>
     <string name="rest_action_share">Chia sẻ</string>
-    <string name="rest_action_favorite">Yêu thích</string>
-    <string name="rest_action_favorited">Đã thích</string>
-    <string name="rest_action_write_review">Viết đánh giá</string>
     <string name="rest_action_add_tour">Thêm vào lịch trình</string>
 
     <string name="rest_no_phone">Quán chưa cập nhật số điện thoại</string>

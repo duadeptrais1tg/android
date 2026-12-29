@@ -2,12 +2,13 @@ package com.nhom.foodtrip.model;
 
 import java.io.Serializable;
 
-/** Ánh xạ 1 dòng của bảng tours (lịch trình). tourDate là mốc thời gian (millis). */
 public class Tour implements Serializable {
     private long id;
     private long userId;
     private String name;
     private long tourDate;
+    private int rating;
+    private String review;
 
     public Tour() {
     }
@@ -23,4 +24,10 @@ public class Tour implements Serializable {
 
     public long getTourDate() { return tourDate; }
     public void setTourDate(long tourDate) { this.tourDate = tourDate; }
+
+    public int getRating() { return rating; }
+    public void setRating(int rating) { this.rating = rating; }
+
+    public String getReview() { return review; }
+    public void setReview(String review) { this.review = review; }
 }
